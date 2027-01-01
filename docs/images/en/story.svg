@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1062" width="1200" height="1062" role="img" aria-labelledby="t d">
+<title id="t">One question in four pictures</title>
+<desc id="d">A comic in four panels. 1: The user asks the AI how much of the bike budget is left. 2: The AI goes by the names: the folder Projects holds a Bike log and a Bike plan. It leaves the NO CONTEXT archive alone, because this question does not need it. 3: It opens the two notes, 120 euros planned and 50 spent, and answers: 70 euros left. 4: It files its report by date under NO CONTEXT. Next month it starts from the user&#x27;s notes again, and it fetches this report when the user asks for it.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="1062" rx="18" fill="#F3F5F8"/>
+<text x="56" y="84" class="h b" font-size="44">One question in four pictures.</text>
+<rect x="56" y="116" width="532" height="420" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M80 460H564" stroke="#8592A6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="96" cy="498" r="19" fill="#17202E"/>
+<text x="96" y="505" class="s b wh" font-size="20" text-anchor="middle">1</text>
+<text x="128" y="505" class="s b" font-size="21">The user asks.</text>
+<rect x="612" y="116" width="532" height="420" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M636 460H1120" stroke="#8592A6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="652" cy="498" r="19" fill="#17202E"/>
+<text x="652" y="505" class="s b wh" font-size="20" text-anchor="middle">2</text>
+<text x="684" y="505" class="s b" font-size="21">The AI goes by the names.</text>
+<rect x="56" y="560" width="532" height="420" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M80 904H564" stroke="#8592A6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="96" cy="942" r="19" fill="#17202E"/>
+<text x="96" y="949" class="s b wh" font-size="20" text-anchor="middle">3</text>
+<text x="128" y="949" class="s b" font-size="21">It opens two notes and names them.</text>
+<rect x="612" y="560" width="532" height="420" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M636 904H1120" stroke="#8592A6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="652" cy="942" r="19" fill="#17202E"/>
+<text x="652" y="949" class="s b wh" font-size="20" text-anchor="middle">4</text>
+<text x="684" y="949" class="s b" font-size="21">The report is filed with its date.</text>
+<path d="M163 396L160 453" stroke="#17202E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M189 396L192 453" stroke="#17202E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M146 402V340a30 28 0 0 1 60 0V402z" fill="#2350B8"/>
+<path d="M200 340L244 318" stroke="#2350B8" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M152 340L135.0 384" stroke="#2350B8" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="176" cy="284" r="27" fill="#E4ECFB" stroke="#2350B8" stroke-width="4"/>
+<path d="M149 278a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#2350B8"/>
+<circle cx="168" cy="288" r="3" fill="#17202E"/><circle cx="186" cy="288" r="3" fill="#17202E"/>
+<path d="M462 406L462 452" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M490 406L490 452" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="444" y="328" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="459" y="346" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M506 342L526 390" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M446 342L426.0 388" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M476 262L476 248" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="476" cy="244" r="7" fill="#B84E08"/>
+<rect x="440" y="262" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="462" cy="288" r="7" fill="#B84E08"/><circle cx="490" cy="288" r="7" fill="#B84E08"/>
+<path d="M108 138H424a12 12 0 0 1 12 12V212a12 12 0 0 1 -12 12H192L182 250L164 224H108a12 12 0 0 1 -12 -12V150a12 12 0 0 1 12 -12z" fill="#E4ECFB" stroke="#2350B8" stroke-width="3" stroke-linejoin="round"/>
+<text x="116" y="172" class="h" font-size="21">How much of the bike</text>
+<text x="116" y="200" class="h" font-size="21">budget is left?</text>
+<path d="M754 266L754 458" stroke="#8592A6" stroke-width="10" stroke-linecap="round" fill="none"/>
+<rect x="640" y="146" width="290" height="124" rx="8" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="785.0" y="178" class="m b" font-size="21" text-anchor="middle">Projects/</text>
+<text x="658" y="210" class="m yo" font-size="19">Bike log.md</text>
+<text x="658" y="238" class="m yo" font-size="19">Bike plan.md</text>
+<path d="M860 406L860 452" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M888 406L888 452" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="842" y="328" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="857" y="346" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M904 342L920 392" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M844 342L814.0 308" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M874 262L874 248" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="874" cy="244" r="7" fill="#B84E08"/>
+<rect x="838" y="262" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="860" cy="288" r="7" fill="#B84E08"/><circle cx="888" cy="288" r="7" fill="#B84E08"/>
+<rect x="978" y="282" width="142" height="176" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="4"/>
+<rect x="988" y="292" width="122" height="34" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1049.0" y="310" class="m b ai" font-size="16" text-anchor="middle">NO CONTEXT</text>
+<rect x="988" y="336.0" width="122" height="32.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1049.0" y="358.0" class="m ai" font-size="16" text-anchor="middle">202606</text>
+<rect x="988" y="376.0" width="122" height="32.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1049.0" y="398.0" class="m ai" font-size="16" text-anchor="middle">202605</text>
+<rect x="988" y="416.0" width="122" height="32.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1049.0" y="438.0" class="m ai" font-size="16" text-anchor="middle">202604</text>
+<text x="1049" y="266" class="s mu" font-size="18" text-anchor="middle">not needed here</text>
+<path d="M140 850L140 896" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M168 850L168 896" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="122" y="772" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="137" y="790" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M184 786L236 782" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M124 786L109.0 830" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M154 706L154 692" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="154" cy="688" r="7" fill="#B84E08"/>
+<rect x="118" y="706" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="140" cy="732" r="7" fill="#B84E08"/><circle cx="168" cy="732" r="7" fill="#B84E08"/>
+<rect x="228" y="728" width="160" height="128" rx="8" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="244" y="756" class="h b" font-size="19">Bike plan</text>
+<text x="244" y="792" class="h" font-size="19">Budget:</text>
+<text x="244" y="817" class="h" font-size="19">120 euros</text>
+<rect x="406" y="728" width="152" height="128" rx="8" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="422" y="756" class="h b" font-size="19">Bike log</text>
+<text x="422" y="792" class="h" font-size="19">Spent so far:</text>
+<text x="422" y="817" class="h" font-size="19">50 euros</text>
+<path d="M128 584H516a12 12 0 0 1 12 12V648a12 12 0 0 1 -12 12H182L162 686L154 660H128a12 12 0 0 1 -12 -12V596a12 12 0 0 1 12 -12z" fill="#FDEFE3" stroke="#B84E08" stroke-width="3" stroke-linejoin="round"/>
+<text x="136" y="618" class="m" font-size="18">70 euros left.</text>
+<text x="136" y="642" class="m" font-size="18">From: Bike plan, Bike log</text>
+<path d="M788 850L788 896" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M816 850L816 896" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="770" y="772" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="785" y="790" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M832 786L910 750" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M772 786L757.0 830" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M802 706L802 692" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="802" cy="688" r="7" fill="#B84E08"/>
+<rect x="766" y="706" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="788" cy="732" r="7" fill="#B84E08"/><circle cx="816" cy="732" r="7" fill="#B84E08"/>
+<rect x="912" y="676" width="190" height="226" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="4"/>
+<rect x="922" y="686" width="170" height="42" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1007.0" y="712" class="m b ai" font-size="24" text-anchor="middle">NO CONTEXT</text>
+<rect x="914" y="738.0" width="186" height="46.0" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="1007.0" y="761.0" class="m ai" font-size="18" text-anchor="middle">202606</text>
+<path d="M993.0 774.0L1021.0 774.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="922" y="792.0" width="170" height="46.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1007.0" y="815.0" class="m ai" font-size="18" text-anchor="middle">202605</text>
+<path d="M993.0 828.0L1021.0 828.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="922" y="846.0" width="170" height="46.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1007.0" y="869.0" class="m ai" font-size="18" text-anchor="middle">202604</text>
+<path d="M993.0 882.0L1021.0 882.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g transform="rotate(-14 904.0 755.0)"><rect x="882" y="728" width="44" height="54" rx="5" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/><path d="M891 742H917" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/><path d="M891 753H906" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/><path d="M891 764H917" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/></g>
+<text x="642" y="606" class="s" font-size="20">Next month the AI starts</text>
+<text x="642" y="633" class="s" font-size="20">from the notes again.</text>
+<text x="642" y="660" class="s" font-size="20">This returns on request.</text>
+<rect x="56" y="1010" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="1042" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

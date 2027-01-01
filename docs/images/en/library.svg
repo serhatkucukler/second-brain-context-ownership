@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" width="1200" height="852" role="img" aria-labelledby="t d">
+<title id="t">The vault as a library with two authors</title>
+<desc id="d">A library scene. 1: a sign named ADDRESSING hangs above a large shelf; the small shelf next to it needs none. 2: the blue books are plain notes; only the user writes them. 3: on a desk lies a page named ASUMM that the user and the AI write together. 4: the AI files its own reports by date in an archive cabinet named NO CONTEXT; the archive is not read by default, and a report is brought out when the user asks for it.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="852" rx="18" fill="#F3F5F8"/>
+<text x="56" y="88" class="h b" font-size="46">The vault is a library with two authors.</text>
+<text x="56" y="130" class="s mu" font-size="23">The labels tell the AI where to look, where to write, and what counts as knowledge.</text>
+<path d="M40 610H1160" stroke="#8592A6" stroke-width="5" stroke-linecap="round"/>
+<rect x="60" y="292" width="306" height="318" rx="6" fill="#DDE3EB" stroke="#8592A6" stroke-width="5"/>
+<rect x="384" y="462" width="116" height="148" rx="6" fill="#DDE3EB" stroke="#8592A6" stroke-width="5"/>
+<rect x="78" y="328" width="20" height="112" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="102" y="320" width="28" height="120" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="134" y="316" width="34" height="124" rx="3" fill="#2350B8" stroke="#2350B8" stroke-width="2"/>
+<text transform="translate(157 430) rotate(-90)" class="h wh" font-size="17">Squeaky chain</text>
+<rect x="172" y="348" width="16" height="92" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="192" y="328" width="28" height="112" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="224" y="316" width="34" height="124" rx="3" fill="#2350B8" stroke="#2350B8" stroke-width="2"/>
+<text transform="translate(247 430) rotate(-90)" class="h wh" font-size="17">Clicking</text>
+<rect x="262" y="328" width="20" height="112" rx="3" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<rect x="286" y="348" width="20" height="92" rx="3" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<rect x="310" y="348" width="20" height="92" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<path d="M62 444H364" stroke="#8592A6" stroke-width="8"/>
+<rect x="78" y="486" width="24" height="112" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="106" y="486" width="20" height="112" rx="3" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<rect x="130" y="506" width="24" height="92" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="158" y="474" width="34" height="124" rx="3" fill="#2350B8" stroke="#2350B8" stroke-width="2"/>
+<text transform="translate(181 588) rotate(-90)" class="h wh" font-size="17">Old parts</text>
+<rect x="196" y="478" width="24" height="120" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="224" y="494" width="20" height="104" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="248" y="474" width="34" height="124" rx="3" fill="#2350B8" stroke="#2350B8" stroke-width="2"/>
+<text transform="translate(271 588) rotate(-90)" class="h wh" font-size="17">Tyres</text>
+<rect x="286" y="486" width="28" height="112" rx="3" fill="#9DB6EC" stroke="#2350B8" stroke-width="2"/>
+<rect x="318" y="506" width="24" height="92" rx="3" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<path d="M62 602H364" stroke="#8592A6" stroke-width="8"/>
+<rect x="396" y="494" width="24" height="104" rx="3" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<rect x="424" y="474" width="34" height="124" rx="3" fill="#2350B8" stroke="#2350B8" stroke-width="2"/>
+<text transform="translate(447 588) rotate(-90)" class="h wh" font-size="17">Bike log</text>
+<path d="M386 602H498" stroke="#8592A6" stroke-width="8"/>
+<path d="M110 168L110 196" stroke="#8592A6" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M316 168L316 196" stroke="#8592A6" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="76" y="194" width="274" height="72" rx="8" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="213.0" y="226" class="m b" font-size="21" text-anchor="middle">ADDRESSING</text>
+<text x="213" y="254" class="h" font-size="18" text-anchor="middle">Squeak: top shelf, left</text>
+<text x="442" y="448" class="s mu" font-size="17" text-anchor="middle">no sign needed</text>
+<path d="M553 546L550 603" stroke="#17202E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M579 546L582 603" stroke="#17202E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M536 552V490a30 28 0 0 1 60 0V552z" fill="#2350B8"/>
+<path d="M590 490L652 516" stroke="#2350B8" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M542 490L525.0 534" stroke="#2350B8" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="566" cy="434" r="27" fill="#E4ECFB" stroke="#2350B8" stroke-width="4"/>
+<path d="M539 428a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#2350B8"/>
+<circle cx="558" cy="438" r="3" fill="#17202E"/><circle cx="576" cy="438" r="3" fill="#17202E"/>
+<path d="M632 502H838M652 502V608M818 502V608" stroke="#8592A6" stroke-width="9" stroke-linecap="round" fill="none"/>
+<rect x="662" y="372" width="146" height="124" rx="6" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="735" y="396" class="m b" font-size="19" text-anchor="middle">ASUMM</text>
+<path d="M678 414L790 414" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M678 456L790 456" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M678 425L776 425" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M678 467L772 467" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M678 436L762 436" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M678 478L754 478" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M880 556L880 602" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M908 556L908 602" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="862" y="478" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="877" y="496" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M924 492L990 450" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M864 492L825.0 516" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M894 412L894 398" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="894" cy="394" r="7" fill="#B84E08"/>
+<rect x="858" y="412" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="880" cy="438" r="7" fill="#B84E08"/><circle cx="908" cy="438" r="7" fill="#B84E08"/>
+<rect x="980" y="360" width="166" height="250" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="4"/>
+<rect x="990" y="370" width="146" height="38" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1063.0" y="392" class="m b ai" font-size="20" text-anchor="middle">NO CONTEXT</text>
+<rect x="982" y="418.0" width="162" height="55.333333333333336" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="1063.0" y="445.6666666666667" class="m ai" font-size="18" text-anchor="middle">202606</text>
+<path d="M1049.0 458.6666666666667L1077.0 458.6666666666667" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="990" y="481.3333333333333" width="146" height="55.333333333333336" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1063.0" y="509.0" class="m ai" font-size="18" text-anchor="middle">202605</text>
+<path d="M1049.0 522.0L1077.0 522.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="990" y="544.6666666666666" width="146" height="55.333333333333336" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="1063.0" y="572.3333333333333" class="m ai" font-size="18" text-anchor="middle">202604</text>
+<path d="M1049.0 585.3333333333333L1077.0 585.3333333333333" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g transform="rotate(-14 968.0 447.0)"><rect x="946" y="420" width="44" height="54" rx="5" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/><path d="M955 434H981" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/><path d="M955 445H970" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/><path d="M955 456H981" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/></g>
+<circle cx="76" cy="194" r="19" fill="#17202E"/>
+<text x="76" y="201" class="s b wh" font-size="20" text-anchor="middle">1</text>
+<circle cx="60" cy="318" r="19" fill="#17202E"/>
+<text x="60" y="325" class="s b wh" font-size="20" text-anchor="middle">2</text>
+<circle cx="662" cy="372" r="19" fill="#17202E"/>
+<text x="662" y="379" class="s b wh" font-size="20" text-anchor="middle">3</text>
+<circle cx="1146" cy="380" r="19" fill="#17202E"/>
+<text x="1146" y="387" class="s b wh" font-size="20" text-anchor="middle">4</text>
+<circle cx="79" cy="659" r="19" fill="#17202E"/>
+<text x="79" y="666" class="s b wh" font-size="20" text-anchor="middle">1</text>
+<text x="108" y="666" class="m b" font-size="21">ADDRESSING</text>
+<text x="108" y="696" class="s" font-size="19">The sign on a large</text>
+<text x="108" y="721" class="s" font-size="19">shelf. Small shelves</text>
+<text x="108" y="747" class="s" font-size="19">need none.</text>
+<circle cx="357" cy="659" r="19" fill="#17202E"/>
+<text x="357" y="666" class="s b wh" font-size="20" text-anchor="middle">2</text>
+<text x="386" y="666" class="h b" font-size="21">Plain notes</text>
+<text x="386" y="696" class="s" font-size="19">The books. Only the</text>
+<text x="386" y="721" class="s" font-size="19">user writes them. The</text>
+<text x="386" y="747" class="s" font-size="19">AI reads, never edits.</text>
+<circle cx="635" cy="659" r="19" fill="#17202E"/>
+<text x="635" y="666" class="s b wh" font-size="20" text-anchor="middle">3</text>
+<text x="664" y="666" class="m b" font-size="21">ASUMM</text>
+<text x="664" y="696" class="s" font-size="19">The shared page. User</text>
+<text x="664" y="721" class="s" font-size="19">and AI each have a</text>
+<text x="664" y="747" class="s" font-size="19">part of it.</text>
+<circle cx="913" cy="659" r="19" fill="#17202E"/>
+<text x="913" y="666" class="s b wh" font-size="20" text-anchor="middle">4</text>
+<text x="942" y="666" class="m b ai" font-size="21">NO CONTEXT</text>
+<text x="942" y="696" class="s" font-size="19">The archive. AI reports</text>
+<text x="942" y="721" class="s" font-size="19">are filed by date and</text>
+<text x="942" y="747" class="s" font-size="19">fetched on request.</text>
+<rect x="56" y="800" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="832" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

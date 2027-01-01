@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" width="1200" height="692" role="img" aria-labelledby="t d">
+<title id="t">A record and a source</title>
+<desc id="d">Two panels. Left, NO CONTEXT: the AI writes alone and files its report by date; it is opened when the user asks for it, and then it counts as a record of what was said. Right, ASUMM: the user and the AI stand at one table and write one page together, made from the user&#x27;s notes with the sources named; the AI reads it by default when an overview is needed, as information.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="692" rx="18" fill="#F3F5F8"/>
+<text x="56" y="84" class="h b" font-size="44">One is a record. One is a source.</text>
+<text x="56" y="124" class="s mu" font-size="23">What the AI writes alone is filed. What should count as knowledge is written together.</text>
+<rect x="56" y="152" width="532" height="444" rx="14" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="84" y="192" class="m b ai" font-size="24">NO CONTEXT</text>
+<path d="M80 440H564" stroke="#8592A6" stroke-width="4" stroke-linecap="round"/>
+<text x="84" y="476" class="s" font-size="20">The AI writes alone, each time a new file.</text>
+<text x="84" y="504" class="s" font-size="20">It shows what was said, and when.</text>
+<rect x="80" y="528" width="484" height="48" rx="10" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<circle cx="107" cy="552" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/><path d="M107 545v8h6" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="559" class="s b wh" font-size="21">Opened on request, as a record</text>
+<rect x="612" y="152" width="532" height="444" rx="14" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="640" y="192" class="m b" font-size="24">ASUMM</text>
+<path d="M636 440H1120" stroke="#8592A6" stroke-width="4" stroke-linecap="round"/>
+<text x="640" y="476" class="s" font-size="20">The user and the AI write together.</text>
+<text x="640" y="504" class="s" font-size="20">Made from the notes, sources named.</text>
+<rect x="636" y="528" width="484" height="48" rx="10" fill="#17202E" stroke="#17202E" stroke-width="0"/>
+<path d="M652 553l8 8l14 -17" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="692" y="559" class="s b wh" font-size="21">Read by default, as information</text>
+<path d="M186 386L186 432" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M214 386L214 432" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="168" y="308" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="183" y="326" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M230 322L308 286" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M170 322L155.0 366" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M200 242L200 228" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="200" cy="224" r="7" fill="#B84E08"/>
+<rect x="164" y="242" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="186" cy="268" r="7" fill="#B84E08"/><circle cx="214" cy="268" r="7" fill="#B84E08"/>
+<rect x="310" y="212" width="190" height="226" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="4"/>
+<rect x="320" y="222" width="170" height="42" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="405.0" y="248" class="m b ai" font-size="24" text-anchor="middle">NO CONTEXT</text>
+<rect x="312" y="274.0" width="186" height="46.0" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="405.0" y="297.0" class="m ai" font-size="18" text-anchor="middle">202606</text>
+<path d="M391.0 310.0L419.0 310.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="320" y="328.0" width="170" height="46.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="405.0" y="351.0" class="m ai" font-size="18" text-anchor="middle">202605</text>
+<path d="M391.0 364.0L419.0 364.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="320" y="382.0" width="170" height="46.0" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<text x="405.0" y="405.0" class="m ai" font-size="18" text-anchor="middle">202604</text>
+<path d="M391.0 418.0L419.0 418.0" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g transform="rotate(-14 302.0 291.0)"><rect x="280" y="264" width="44" height="54" rx="5" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/><path d="M289 278H315" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/><path d="M289 289H304" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/><path d="M289 300H315" stroke="#B84E08" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M687 376L684 433" stroke="#17202E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M713 376L716 433" stroke="#17202E" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M670 382V320a30 28 0 0 1 60 0V382z" fill="#2350B8"/>
+<path d="M724 320L790 350" stroke="#2350B8" stroke-width="13" stroke-linecap="round" fill="none"/>
+<path d="M676 320L659.0 364" stroke="#2350B8" stroke-width="13" stroke-linecap="round" fill="none"/>
+<circle cx="700" cy="264" r="27" fill="#E4ECFB" stroke="#2350B8" stroke-width="4"/>
+<path d="M673 258a27 27 0 0 1 54 0q-20 -14 -54 0z" fill="#2350B8"/>
+<circle cx="692" cy="268" r="3" fill="#17202E"/><circle cx="710" cy="268" r="3" fill="#17202E"/>
+<path d="M774 336H986M794 336V438M966 336V438" stroke="#8592A6" stroke-width="9" stroke-linecap="round" fill="none"/>
+<rect x="806" y="192" width="148" height="138" rx="6" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="880" y="218" class="m b" font-size="19" text-anchor="middle">ASUMM</text>
+<path d="M824 238L934 238" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M824 286L934 286" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M824 250L920 250" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M824 298L916 298" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M824 262L906 262" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M824 310L898 310" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1038 386L1038 432" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M1066 386L1066 432" stroke="#556173" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="1020" y="308" width="64" height="82" rx="12" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<rect x="1035" y="326" width="34" height="22" rx="5" fill="#FDEFE3" stroke="#FDEFE3" stroke-width="0"/>
+<path d="M1082 322L1110 370" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M1022 322L980.0 342" stroke="#B84E08" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M1052 242L1052 228" stroke="#B84E08" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="1052" cy="224" r="7" fill="#B84E08"/>
+<rect x="1016" y="242" width="72" height="56" rx="14" fill="#FDEFE3" stroke="#B84E08" stroke-width="4"/>
+<circle cx="1038" cy="268" r="7" fill="#B84E08"/><circle cx="1066" cy="268" r="7" fill="#B84E08"/>
+<rect x="56" y="640" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="672" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

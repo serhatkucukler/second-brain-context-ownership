@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 882" width="1200" height="882" role="img" aria-labelledby="t d">
+<title id="t">Why an old report is a record, not a source</title>
+<desc id="d">Without the rule, one note about a tap that dripped twice turns into a tap that has long been broken within three reports. With the rule, every report starts from the note and is filed under NO CONTEXT as a record.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="882" rx="18" fill="#F3F5F8"/>
+<text x="56" y="70" class="h b" font-size="34">Without the rule, a guess becomes a fact</text>
+<text x="56" y="102" class="s mu" font-size="21">Each report reads the one before it, and the context is falsified a little more.</text>
+<rect x="56" y="128" width="248" height="176" rx="10" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<text x="76" y="162" class="s b yo" font-size="20">January</text>
+<text x="76" y="186" class="s mu" font-size="17">user&#x27;s note</text>
+<text x="76" y="224" class="h" font-size="23">The tap dripped</text>
+<text x="76" y="255" class="h" font-size="23">twice this week.</text>
+<rect x="336" y="128" width="248" height="176" rx="10" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="356" y="162" class="s b ai" font-size="20">January</text>
+<text x="356" y="186" class="s mu" font-size="17">AI report</text>
+<text x="356" y="224" class="m" font-size="19">The tap may</text>
+<text x="356" y="249" class="m" font-size="19">be getting</text>
+<text x="356" y="275" class="m" font-size="19">loose.</text>
+<path d="M308 216H332" fill="none" stroke="#2350B8" stroke-width="4" stroke-linejoin="round" marker-end="url(#y)"/>
+<rect x="616" y="128" width="248" height="176" rx="10" fill="#F6CFAE" stroke="#B84E08" stroke-width="2"/>
+<text x="636" y="162" class="s b " font-size="20">February</text>
+<text x="636" y="186" class="s " font-size="17">AI report</text>
+<text x="636" y="224" class="m" font-size="19">The tap</text>
+<text x="636" y="249" class="m" font-size="19">problem</text>
+<text x="636" y="275" class="m" font-size="19">continues.</text>
+<path d="M588 216H612" fill="none" stroke="#B84E08" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="896" y="128" width="248" height="176" rx="10" fill="#B84E08" stroke="#B84E08" stroke-width="2"/>
+<text x="916" y="162" class="s b wh" font-size="20">March</text>
+<text x="916" y="186" class="s wh" font-size="17">AI report</text>
+<text x="916" y="224" class="m wh" font-size="19">The tap has</text>
+<text x="916" y="249" class="m wh" font-size="19">been broken</text>
+<text x="916" y="275" class="m wh" font-size="19">a long time.</text>
+<path d="M868 216H892" fill="none" stroke="#B84E08" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="56" y="340" class="s" font-size="21">The user wrote that the tap dripped twice. The rest is the AI quoting itself.</text>
+<path d="M56 378H1144" fill="none" stroke="#CFD6E0" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="434" class="h b" font-size="34">With the rule, the user&#x27;s note stays the source</text>
+<text x="56" y="466" class="s mu" font-size="21">Each report starts from the user&#x27;s note. Afterwards it is filed as a record.</text>
+<rect x="56" y="530" width="248" height="176" rx="10" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<text x="76" y="564" class="s b yo" font-size="20">January</text>
+<text x="76" y="588" class="s mu" font-size="17">user&#x27;s note</text>
+<text x="76" y="626" class="h" font-size="23">The tap dripped</text>
+<text x="76" y="657" class="h" font-size="23">twice this week.</text>
+<path d="M180.0 528V496H1020.0" fill="none" stroke="#2350B8" stroke-width="4" stroke-linejoin="round"/>
+<rect x="336" y="530" width="248" height="176" rx="10" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="356" y="564" class="s b ai" font-size="20">January</text>
+<text x="356" y="588" class="s mu" font-size="17">AI report</text>
+<text x="356" y="626" class="m" font-size="19">Dripped twice</text>
+<text x="356" y="651" class="m" font-size="19">this week.</text>
+<path d="M460 496V525" fill="none" stroke="#2350B8" stroke-width="4" stroke-linejoin="round" marker-end="url(#y)"/>
+<path d="M460 708V742" fill="none" stroke="#B84E08" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="616" y="530" width="248" height="176" rx="10" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="636" y="564" class="s b ai" font-size="20">February</text>
+<text x="636" y="588" class="s mu" font-size="17">AI report</text>
+<text x="636" y="626" class="m" font-size="19">Dripped twice</text>
+<text x="636" y="651" class="m" font-size="19">in January.</text>
+<text x="636" y="677" class="m" font-size="19">Nothing since.</text>
+<path d="M740 496V525" fill="none" stroke="#2350B8" stroke-width="4" stroke-linejoin="round" marker-end="url(#y)"/>
+<path d="M740 708V742" fill="none" stroke="#B84E08" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="896" y="530" width="248" height="176" rx="10" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="916" y="564" class="s b ai" font-size="20">March</text>
+<text x="916" y="588" class="s mu" font-size="17">AI report</text>
+<text x="916" y="626" class="m" font-size="19">Dripped twice</text>
+<text x="916" y="651" class="m" font-size="19">in January.</text>
+<text x="916" y="677" class="m" font-size="19">No newer notes.</text>
+<path d="M1020 496V525" fill="none" stroke="#2350B8" stroke-width="4" stroke-linejoin="round" marker-end="url(#y)"/>
+<path d="M1020 708V742" fill="none" stroke="#B84E08" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="336" y="746" width="808" height="62" rx="10" fill="url(#hatch)" stroke="#B84E08" stroke-width="2"/>
+<rect x="420" y="756" width="640" height="42" rx="8" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="740" y="784" text-anchor="middle" font-size="19"><tspan class="m b ai">NO CONTEXT AI Reports/</tspan><tspan class="s" dx="16">Filed by date, not used as a source</tspan></text>
+<rect x="56" y="830" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="862" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

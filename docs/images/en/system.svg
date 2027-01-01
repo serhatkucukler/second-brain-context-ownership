@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" width="1200" height="852" role="img" aria-labelledby="t d">
+<title id="t">How a question travels through the vault</title>
+<desc id="d">A question has no fixed first step. For an overview it goes to ASUMM, for a project, a day or a detail straight to a plain note by folder and file name, and in a large know-how folder through its ADDRESSING file to the note. Each way ends in an answer. An answer worth keeping is filed under NO CONTEXT. From there a report comes back only when the user asks for it, as a record. Semantic search is an optional side path that leads to plain notes.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="852" rx="18" fill="#F3F5F8"/>
+<g transform="translate(0 -32)">
+<path d="M252 256H274" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round"/>
+<path d="M274 290V157H632" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M274 256V290H632" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M274 290V421H292" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M554 421H594V360H632" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M894 157H930V256H958" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M894 323H930V256" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round"/>
+<path d="M274 421V578H292" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#g)"/>
+<path d="M554 578H765V404" fill="none" stroke="#556173" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#g)"/>
+<text x="296" y="145" class="s" font-size="19">where something stands</text>
+<text x="296" y="278" class="s" font-size="19">by folder and file name</text>
+<text x="296" y="340" class="s" font-size="19">a large know-how folder</text>
+<rect x="56" y="196" width="192" height="120" rx="10" fill="#FFFFFF" stroke="#2350B8" stroke-width="2"/>
+<text x="76" y="234" class="h b" font-size="21">Question</text>
+<text x="76" y="262" class="s mu" font-size="18">The user asks</text>
+<text x="76" y="286" class="s mu" font-size="18">about the vault</text>
+<rect x="640" y="84" width="250" height="146" rx="10" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<text x="660" y="122" class="m b" font-size="21">ASUMM</text>
+<text x="660" y="150" class="s mu" font-size="18">For an overview</text>
+<rect x="660" y="182" width="70" height="34" rx="17" fill="#2350B8" stroke="#2350B8" stroke-width="0"/>
+<text x="695.0" y="205" class="h wh" font-size="18" text-anchor="middle">User</text>
+<rect x="738" y="182" width="54" height="34" rx="17" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<text x="765.0" y="205" class="m wh" font-size="18" text-anchor="middle">AI</text>
+<rect x="640" y="250" width="250" height="146" rx="10" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<text x="660" y="288" class="h b" font-size="21">Plain notes</text>
+<text x="660" y="316" class="s mu" font-size="18">For one exact detail</text>
+<rect x="660" y="348" width="70" height="34" rx="17" fill="#2350B8" stroke="#2350B8" stroke-width="0"/>
+<text x="695.0" y="371" class="h wh" font-size="18" text-anchor="middle">User</text>
+<rect x="300" y="350" width="250" height="142" rx="10" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<text x="320" y="388" class="m b" font-size="21">ADDRESSING</text>
+<text x="320" y="416" class="s mu" font-size="18">Its index</text>
+<rect x="320" y="444" width="70" height="34" rx="17" fill="#2350B8" stroke="#2350B8" stroke-width="0"/>
+<text x="355.0" y="467" class="h wh" font-size="18" text-anchor="middle">User</text>
+<rect x="398" y="444" width="54" height="34" rx="17" fill="#B84E08" stroke="#B84E08" stroke-width="0"/>
+<text x="425.0" y="467" class="m wh" font-size="18" text-anchor="middle">AI</text>
+<rect x="966" y="196" width="178" height="120" rx="10" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<text x="986" y="234" class="h b" font-size="21">Answer</text>
+<text x="986" y="262" class="s mu" font-size="18">with the files</text>
+<text x="986" y="286" class="s mu" font-size="18">it came from</text>
+<rect x="300" y="530" width="250" height="96" rx="10" fill="#FFFFFF" stroke="#556173" stroke-width="2" stroke-dasharray="3 8"/>
+<text x="320" y="568" class="h b" font-size="21">Semantic search</text>
+<text x="320" y="596" class="s mu" font-size="18">Optional, not included</text>
+<path d="M1055 320V672" fill="none" stroke="#B84E08" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1037" y="652" class="s" font-size="19" text-anchor="end">Worth keeping? Saved as a new file</text>
+<rect x="640" y="680" width="504" height="100" rx="10" fill="url(#hatch)" stroke="#B84E08" stroke-width="2"/>
+<rect x="664" y="694" width="456" height="72" rx="8" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="892" y="724" class="m b ai" font-size="23" text-anchor="middle">NO CONTEXT</text>
+<text x="892" y="752" class="s" font-size="18" text-anchor="middle">The archive: requested reports, filed by date</text>
+<path d="M636 730H152V324" fill="none" stroke="#B84E08" stroke-width="3" stroke-linejoin="round" stroke-dasharray="10 9" marker-end="url(#a)"/>
+<rect x="334" y="708" width="120" height="44" rx="22" fill="#2350B8" stroke="#2350B8" stroke-width="0"/>
+<text x="394" y="737" class="s b wh" font-size="19" text-anchor="middle">User asks</text>
+<text x="394" y="688" class="s b ai" font-size="20" text-anchor="middle">Back on request, as a record</text>
+</g>
+<rect x="56" y="800" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="832" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

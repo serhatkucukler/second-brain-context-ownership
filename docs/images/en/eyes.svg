@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 772" width="1200" height="772" role="img" aria-labelledby="t d">
+<title id="t">The same folder, seen by the user and by the AI</title>
+<desc id="d">Two windows side by side. In the user&#x27;s window, every file has its name. In the one for the AI, the two plain notes and the shared summary are open, while the note with loose ideas and the monthly report are hatched and only counted, as long as the user has not asked for them. The folder name NO CONTEXT AI Reports stays visible to both.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="772" rx="18" fill="#F3F5F8"/>
+<text x="56" y="84" class="h b" font-size="44">The same vault, two pairs of eyes.</text>
+<text x="56" y="124" class="s mu" font-size="23">For an ordinary question, the AI learns that something is there, but not what.</text>
+<rect x="56" y="156" width="528" height="524" rx="14" fill="#FFFFFF" stroke="#2350B8" stroke-width="3"/>
+<path d="M58 212V170a12 12 0 0 1 12 -12H570a12 12 0 0 1 12 12V212z" fill="#2350B8"/>
+<text x="80" y="193" class="h b wh" font-size="23">What the user sees</text>
+<path d="M80 240h14l6 6h18v22h-38z" fill="#8592A6"/>
+<text x="132" y="262" class="m b" font-size="19">Projects/</text>
+<rect x="100" y="286" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="122" y="316" class="m" font-size="18">Bike log.md</text>
+<path d="M512 309Q529 289 546 309Q529 329 512 309z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="529" cy="309" r="6" fill="#556173"/>
+<rect x="100" y="342" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="122" y="372" class="m" font-size="18">Bike plan.md</text>
+<path d="M512 365Q529 345 546 365Q529 385 512 365z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="529" cy="365" r="6" fill="#556173"/>
+<rect x="100" y="398" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="122" y="428" class="m" font-size="18">NO CONTEXT - loose ideas.md</text>
+<path d="M512 421Q529 401 546 421Q529 441 512 421z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="529" cy="421" r="6" fill="#556173"/>
+<path d="M80 464h14l6 6h18v22h-38z" fill="#8592A6"/>
+<text x="132" y="486" class="m b" font-size="19">ASUMM Files/</text>
+<rect x="100" y="510" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="122" y="540" class="m" font-size="18">ASUMM - Bike repair.md</text>
+<path d="M512 533Q529 513 546 533Q529 553 512 533z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="529" cy="533" r="6" fill="#556173"/>
+<path d="M80 576h14l6 6h18v22h-38z" fill="#8592A6"/>
+<text x="132" y="598" class="m b" font-size="19">NO CONTEXT AI Reports/</text>
+<rect x="100" y="622" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="122" y="652" class="m" font-size="18">20260531 - monthly-report.md</text>
+<path d="M512 645Q529 625 546 645Q529 665 512 645z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="529" cy="645" r="6" fill="#556173"/>
+<rect x="616" y="156" width="528" height="524" rx="14" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<path d="M618 212V170a12 12 0 0 1 12 -12H1130a12 12 0 0 1 12 12V212z" fill="#B84E08"/>
+<text x="640" y="193" class="m b wh" font-size="23">What the AI sees</text>
+<path d="M640 240h14l6 6h18v22h-38z" fill="#8592A6"/>
+<text x="692" y="262" class="m b" font-size="19">Projects/</text>
+<rect x="660" y="286" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="682" y="316" class="m" font-size="18">Bike log.md</text>
+<path d="M1072 309Q1089 289 1106 309Q1089 329 1072 309z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="1089" cy="309" r="6" fill="#556173"/>
+<rect x="660" y="342" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="682" y="372" class="m" font-size="18">Bike plan.md</text>
+<path d="M1072 365Q1089 345 1106 365Q1089 385 1072 365z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="1089" cy="365" r="6" fill="#556173"/>
+<rect x="660" y="398" width="460" height="46" rx="7" fill="url(#hatch)" stroke="#B84E08" stroke-width="2"/>
+<rect x="672" y="404" width="270" height="34" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="1066" y="402" width="46" height="38" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="682" y="428" class="s b ai" font-size="18">1 file, not named</text>
+<path d="M1072 421Q1089 401 1106 421Q1089 441 1072 421z" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/><circle cx="1089" cy="421" r="6" fill="#B84E08"/>
+<path d="M1073 435L1105 407" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M640 464h14l6 6h18v22h-38z" fill="#8592A6"/>
+<text x="692" y="486" class="m b" font-size="19">ASUMM Files/</text>
+<rect x="660" y="510" width="460" height="46" rx="7" fill="#F3F5F8" stroke="#CFD6E0" stroke-width="2"/>
+<text x="682" y="540" class="m" font-size="18">ASUMM - Bike repair.md</text>
+<path d="M1072 533Q1089 513 1106 533Q1089 553 1072 533z" fill="#FFFFFF" stroke="#556173" stroke-width="3"/><circle cx="1089" cy="533" r="6" fill="#556173"/>
+<path d="M640 576h14l6 6h18v22h-38z" fill="#8592A6"/>
+<text x="692" y="598" class="m b" font-size="19">NO CONTEXT AI Reports/</text>
+<rect x="660" y="622" width="460" height="46" rx="7" fill="url(#hatch)" stroke="#B84E08" stroke-width="2"/>
+<rect x="672" y="628" width="270" height="34" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<rect x="1066" y="626" width="46" height="38" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="682" y="652" class="s b ai" font-size="18">1 file, not named</text>
+<path d="M1072 645Q1089 625 1106 645Q1089 665 1072 645z" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/><circle cx="1089" cy="645" r="6" fill="#B84E08"/>
+<path d="M1073 659L1105 631" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="56" y="720" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="752" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

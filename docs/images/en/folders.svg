@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" width="1200" height="804" role="img" aria-labelledby="t d">
+<title id="t">Four kinds of folders</title>
+<desc id="d">Four panels. Projects holds the user&#x27;s own notes, found by their names. Bike Know-how is a large collection with subfolders and an ADDRESSING file that leads to the right note. ASUMM Files keeps all shared summaries in one place. NO CONTEXT AI Reports holds what the AI wrote, filed by date and opened when the user asks.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="804" rx="18" fill="#F3F5F8"/>
+<text x="56" y="84" class="h b" font-size="44">Four kinds of folders.</text>
+<text x="56" y="124" class="s mu" font-size="23">Only the large collection has an index. Everywhere else the names are enough.</text>
+<rect x="56" y="152" width="532" height="272" rx="14" fill="#FFFFFF" stroke="#2350B8" stroke-width="3"/>
+<path d="M82 174h18.0l7.2 7.2h23.400000000000002v28.8h-48.6z" fill="#2350B8"/>
+<text x="146" y="202" class="m b" font-size="22">Projects/</text>
+<rect x="106" y="230" width="440" height="42" rx="7" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<text x="126" y="257" class="m" font-size="18">Bike plan.md</text>
+<rect x="106" y="282" width="440" height="42" rx="7" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<text x="126" y="309" class="m" font-size="18">Bike log.md</text>
+<text x="82" y="378" class="s" font-size="20">The user&#x27;s notes.</text>
+<text x="82" y="405" class="s" font-size="20">Found by their names.</text>
+<rect x="612" y="152" width="532" height="272" rx="14" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<path d="M638 174h18.0l7.2 7.2h23.400000000000002v28.8h-48.6z" fill="#17202E"/>
+<text x="702" y="202" class="m b" font-size="22">Bike Know-how/</text>
+<rect x="662" y="230" width="440" height="42" rx="7" fill="#FFFFFF" stroke="#17202E" stroke-width="2"/>
+<rect x="662" y="236" width="7" height="15" fill="#2350B8"/><rect x="662" y="251" width="7" height="15" fill="#B84E08"/>
+<text x="682" y="257" class="m b" font-size="18">ADDRESSING - Bike Know-how.md</text>
+<text x="638" y="378" class="s" font-size="20">A large collection on one subject.</text>
+<text x="638" y="405" class="s" font-size="20">The index leads to the right note.</text>
+<path d="M662 292h10.0l4.0 4.0h13.0v16.0h-27.0z" fill="#8592A6"/>
+<text x="698" y="309" class="m" font-size="18">Choosing/</text>
+<path d="M818 292h10.0l4.0 4.0h13.0v16.0h-27.0z" fill="#8592A6"/>
+<text x="854" y="309" class="m" font-size="18">Noises/</text>
+<path d="M942 292h10.0l4.0 4.0h13.0v16.0h-27.0z" fill="#8592A6"/>
+<text x="978" y="309" class="m" font-size="18">Tyres/</text>
+<rect x="56" y="448" width="532" height="272" rx="14" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<path d="M82 470h18.0l7.2 7.2h23.400000000000002v28.8h-48.6z" fill="#17202E"/>
+<text x="146" y="498" class="m b" font-size="22">ASUMM Files/</text>
+<rect x="106" y="526" width="440" height="42" rx="7" fill="#FFFFFF" stroke="#17202E" stroke-width="2"/>
+<rect x="106" y="532" width="7" height="15" fill="#2350B8"/><rect x="106" y="547" width="7" height="15" fill="#B84E08"/>
+<text x="126" y="553" class="m b" font-size="18">ASUMM - Bike repair.md</text>
+<text x="82" y="674" class="s" font-size="20">The pages written together,</text>
+<text x="82" y="701" class="s" font-size="20">all in one place.</text>
+<rect x="106" y="578" width="440" height="42" rx="7" fill="#FFFFFF" stroke="#556173" stroke-width="2" stroke-dasharray="6 7"/>
+<text x="126" y="605" class="s mu" font-size="18">one page for each topic</text>
+<rect x="612" y="448" width="532" height="272" rx="14" fill="#FFFFFF" stroke="#B84E08" stroke-width="3"/>
+<path d="M638 470h18.0l7.2 7.2h23.400000000000002v28.8h-48.6z" fill="#B84E08"/>
+<text x="702" y="498" class="m b ai" font-size="22">NO CONTEXT AI Reports/</text>
+<rect x="662" y="526" width="440" height="42" rx="7" fill="url(#hatch)" stroke="#B84E08" stroke-width="2"/>
+<rect x="672" y="532" width="330" height="30" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="682" y="553" class="m" font-size="18">20260430 - monthly-report.md</text>
+<rect x="662" y="578" width="440" height="42" rx="7" fill="url(#hatch)" stroke="#B84E08" stroke-width="2"/>
+<rect x="672" y="584" width="330" height="30" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="682" y="605" class="m" font-size="18">20260531 - monthly-report.md</text>
+<text x="638" y="674" class="s" font-size="20">Written by the AI, filed by date.</text>
+<text x="638" y="701" class="s" font-size="20">Opened on request.</text>
+<rect x="56" y="752" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="784" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

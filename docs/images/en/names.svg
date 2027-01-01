@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 742" width="1200" height="742" role="img" aria-labelledby="t d">
+<title id="t">A file name that can be searched</title>
+<desc id="d">The path NO CONTEXT AI Reports, 20260531 - monthly-report.md, in three parts: the folder says who wrote it, the date says when, the topic says what about. Below, three searches in the same four files: 202605 finds the two from May 2026, monthly-report finds the three monthly reports, 20260531 finds one.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="742" rx="18" fill="#F3F5F8"/>
+<text x="56" y="84" class="h b" font-size="44">A name that answers before the file is opened.</text>
+<text x="56" y="124" class="s mu" font-size="23">Folder, date, topic. Knowing one of them is enough to search.</text>
+<rect x="56" y="158" width="436" height="72" rx="10" fill="url(#hatch)" stroke="#B84E08" stroke-width="3"/>
+<rect x="68" y="170" width="412" height="48" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="274.0" y="204" class="m b ai" font-size="29" text-anchor="middle">NO CONTEXT AI Reports/</text>
+<path d="M70 234L70 252" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="62" y="276" class="s b" font-size="21">Who wrote it</text>
+<text x="62" y="304" class="s mu" font-size="18">The AI. Opened on request.</text>
+<rect x="516" y="158" width="196" height="72" rx="10" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="614.0" y="204" class="m b" font-size="29" text-anchor="middle">20260531</text>
+<path d="M530 234L530 252" stroke="#17202E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="522" y="276" class="s b" font-size="21">When</text>
+<text x="522" y="304" class="s mu" font-size="18">Year first: it sorts itself.</text>
+<rect x="764" y="158" width="290" height="72" rx="10" fill="#FFFFFF" stroke="#2350B8" stroke-width="3"/>
+<text x="909.0" y="204" class="m b yo" font-size="29" text-anchor="middle">monthly-report</text>
+<path d="M778 234L778 252" stroke="#2350B8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="770" y="276" class="s b" font-size="21">What about</text>
+<text x="770" y="304" class="s mu" font-size="18">Always spelled alike.</text>
+<text x="738" y="206" class="m b mu" font-size="29" text-anchor="middle">-</text>
+<text x="1064" y="206" class="m b mu" font-size="29">.md</text>
+<rect x="56" y="344" width="344" height="306" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<rect x="76" y="364" width="304" height="46" rx="23" fill="#F3F5F8" stroke="#17202E" stroke-width="3"/>
+<circle cx="100" cy="385" r="8" fill="none" stroke="#17202E" stroke-width="4"/>
+<path d="M106 391L113 398" stroke="#17202E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="126" y="394" class="m b" font-size="20">202605</text>
+<text x="90" y="449" class="m mu" font-size="17">20260430 - monthly-report</text>
+<rect x="76" y="468" width="304" height="34" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="90" y="491" class="m b" font-size="17">20260512 - squeaky-chain</text>
+<rect x="76" y="510" width="304" height="34" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="90" y="533" class="m b" font-size="17">20260531 - monthly-report</text>
+<text x="90" y="575" class="m mu" font-size="17">20260630 - monthly-report</text>
+<text x="76" y="626" class="s b" font-size="20">Everything from May 2026</text>
+<rect x="428" y="344" width="344" height="306" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<rect x="448" y="364" width="304" height="46" rx="23" fill="#F3F5F8" stroke="#17202E" stroke-width="3"/>
+<circle cx="472" cy="385" r="8" fill="none" stroke="#17202E" stroke-width="4"/>
+<path d="M478 391L485 398" stroke="#17202E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="498" y="394" class="m b" font-size="20">monthly-report</text>
+<rect x="448" y="426" width="304" height="34" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="462" y="449" class="m b" font-size="17">20260430 - monthly-report</text>
+<text x="462" y="491" class="m mu" font-size="17">20260512 - squeaky-chain</text>
+<rect x="448" y="510" width="304" height="34" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="462" y="533" class="m b" font-size="17">20260531 - monthly-report</text>
+<rect x="448" y="552" width="304" height="34" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="462" y="575" class="m b" font-size="17">20260630 - monthly-report</text>
+<text x="448" y="626" class="s b" font-size="20">The whole series</text>
+<rect x="800" y="344" width="344" height="306" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<rect x="820" y="364" width="304" height="46" rx="23" fill="#F3F5F8" stroke="#17202E" stroke-width="3"/>
+<circle cx="844" cy="385" r="8" fill="none" stroke="#17202E" stroke-width="4"/>
+<path d="M850 391L857 398" stroke="#17202E" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="870" y="394" class="m b" font-size="20">20260531</text>
+<text x="834" y="449" class="m mu" font-size="17">20260430 - monthly-report</text>
+<text x="834" y="491" class="m mu" font-size="17">20260512 - squeaky-chain</text>
+<rect x="820" y="510" width="304" height="34" rx="6" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="834" y="533" class="m b" font-size="17">20260531 - monthly-report</text>
+<text x="834" y="575" class="m mu" font-size="17">20260630 - monthly-report</text>
+<text x="820" y="626" class="s b" font-size="20">One day</text>
+<rect x="56" y="690" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="722" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

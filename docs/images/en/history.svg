@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" width="1200" height="852" role="img" aria-labelledby="t d">
+<title id="t">Three questions and the archive</title>
+<desc id="d">Six monthly AI reports, January to June, lie under NO CONTEXT. First question: how much of the budget is left? No report is opened, the user&#x27;s notes answer. Second: what did the March report say? That one report is opened and quoted as a record. Third: how did your advice change since March? The March and June reports are opened and compared, and what is true today still comes from the user&#x27;s notes.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="852" rx="18" fill="#F3F5F8"/>
+<text x="56" y="84" class="h b" font-size="44">The archive opens on request.</text>
+<text x="56" y="124" class="s mu" font-size="23">Six monthly reports under NO CONTEXT. Each keeps its date, and none is overwritten.</text>
+<rect x="56" y="156" width="1088" height="192" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M92 200H330a12 12 0 0 1 12 12V274a12 12 0 0 1 -12 12H126L96 312L98 286H92a12 12 0 0 1 -12 -12V212a12 12 0 0 1 12 -12z" fill="#E4ECFB" stroke="#2350B8" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="234" class="h" font-size="21">How much of the</text>
+<text x="100" y="262" class="h" font-size="21">budget is left?</text>
+<rect x="372" y="230" width="444" height="100" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="3"/>
+<rect x="386" y="240" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="417" y="266" class="m mu" font-size="18" text-anchor="middle">Jan</text>
+<path d="M396 282L438 282" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M396 294L429 294" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M396 306L420 306" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="457" y="240" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="488" y="266" class="m mu" font-size="18" text-anchor="middle">Feb</text>
+<path d="M467 282L509 282" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M467 294L500 294" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M467 306L491 306" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="528" y="240" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="559" y="266" class="m mu" font-size="18" text-anchor="middle">Mar</text>
+<path d="M538 282L580 282" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M538 294L571 294" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M538 306L562 306" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="599" y="240" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="630" y="266" class="m mu" font-size="18" text-anchor="middle">Apr</text>
+<path d="M609 282L651 282" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M609 294L642 294" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M609 306L633 306" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="670" y="240" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="701" y="266" class="m mu" font-size="18" text-anchor="middle">May</text>
+<path d="M680 282L722 282" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M680 294L713 294" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M680 306L704 306" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="741" y="240" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="772" y="266" class="m mu" font-size="18" text-anchor="middle">Jun</text>
+<path d="M751 282L793 282" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M751 294L784 294" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M751 306L775 306" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="844" y="218" class="s b" font-size="21">No report is opened.</text>
+<text x="844" y="254" class="s" font-size="20">The notes answer this.</text>
+<rect x="56" y="364" width="1088" height="192" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M92 408H330a12 12 0 0 1 12 12V482a12 12 0 0 1 -12 12H126L96 520L98 494H92a12 12 0 0 1 -12 -12V420a12 12 0 0 1 12 -12z" fill="#E4ECFB" stroke="#2350B8" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="442" class="h" font-size="21">What did the March</text>
+<text x="100" y="470" class="h" font-size="21">report say?</text>
+<rect x="372" y="438" width="444" height="100" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="3"/>
+<rect x="386" y="448" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="417" y="474" class="m mu" font-size="18" text-anchor="middle">Jan</text>
+<path d="M396 490L438 490" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M396 502L429 502" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M396 514L420 514" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="457" y="448" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="488" y="474" class="m mu" font-size="18" text-anchor="middle">Feb</text>
+<path d="M467 490L509 490" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M467 502L500 502" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M467 514L491 514" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="528" y="382" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="4"/>
+<text x="559" y="408" class="m b ai" font-size="18" text-anchor="middle">Mar</text>
+<path d="M538 424L580 424" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M538 436L571 436" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M538 448L562 448" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="599" y="448" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="630" y="474" class="m mu" font-size="18" text-anchor="middle">Apr</text>
+<path d="M609 490L651 490" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M609 502L642 502" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M609 514L633 514" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="670" y="448" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="701" y="474" class="m mu" font-size="18" text-anchor="middle">May</text>
+<path d="M680 490L722 490" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M680 502L713 502" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M680 514L704 514" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="741" y="448" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="772" y="474" class="m mu" font-size="18" text-anchor="middle">Jun</text>
+<path d="M751 490L793 490" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M751 502L784 502" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M751 514L775 514" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="844" y="426" class="s b" font-size="21">One report, as a record.</text>
+<text x="844" y="462" class="s" font-size="20">The AI says: “The March</text>
+<text x="844" y="489" class="s" font-size="20">report said …”</text>
+<rect x="56" y="572" width="1088" height="192" rx="14" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="3"/>
+<path d="M92 616H330a12 12 0 0 1 12 12V690a12 12 0 0 1 -12 12H126L96 728L98 702H92a12 12 0 0 1 -12 -12V628a12 12 0 0 1 12 -12z" fill="#E4ECFB" stroke="#2350B8" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="650" class="h" font-size="21">How did your advice</text>
+<text x="100" y="678" class="h" font-size="21">change since March?</text>
+<rect x="372" y="646" width="444" height="100" rx="8" fill="url(#hatch)" stroke="#B84E08" stroke-width="3"/>
+<rect x="386" y="656" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="417" y="682" class="m mu" font-size="18" text-anchor="middle">Jan</text>
+<path d="M396 698L438 698" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M396 710L429 710" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M396 722L420 722" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="457" y="656" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="488" y="682" class="m mu" font-size="18" text-anchor="middle">Feb</text>
+<path d="M467 698L509 698" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M467 710L500 710" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M467 722L491 722" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="528" y="590" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="4"/>
+<text x="559" y="616" class="m b ai" font-size="18" text-anchor="middle">Mar</text>
+<path d="M538 632L580 632" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M538 644L571 644" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M538 656L562 656" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="599" y="656" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="630" y="682" class="m mu" font-size="18" text-anchor="middle">Apr</text>
+<path d="M609 698L651 698" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M609 710L642 710" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M609 722L633 722" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="670" y="656" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="701" y="682" class="m mu" font-size="18" text-anchor="middle">May</text>
+<path d="M680 698L722 698" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M680 710L713 710" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M680 722L704 722" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="741" y="590" width="62" height="80" rx="6" fill="#FFFFFF" stroke="#B84E08" stroke-width="4"/>
+<text x="772" y="616" class="m b ai" font-size="18" text-anchor="middle">Jun</text>
+<path d="M751 632L793 632" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M751 644L784 644" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M751 656L775 656" stroke="#B84E08" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="844" y="634" class="s b" font-size="21">Two reports, compared.</text>
+<text x="844" y="670" class="s" font-size="20">What is true today still</text>
+<text x="844" y="697" class="s" font-size="20">comes from the notes.</text>
+<rect x="56" y="800" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="832" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

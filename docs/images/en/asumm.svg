@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 672" width="1200" height="672" role="img" aria-labelledby="t d">
+<title id="t">One ASUMM page, two authors</title>
+<desc id="d">The human part is never changed by the script. Only the block between the two markers is replaced. Each source is recorded with a fingerprint.</desc>
+<style>
+text { fill: #17202E; }
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+.mu { fill: #556173; } .yo { fill: #2350B8; } .ai { fill: #B84E08; } .wh { fill: #FFFFFF; }
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#556173"/></marker><marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2350B8"/></marker><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FDEFE3"/><rect width="4" height="12" fill="#F6CFAE"/></pattern></defs>
+<rect width="1200" height="672" rx="18" fill="#F3F5F8"/>
+<rect x="56" y="48" width="680" height="524" rx="10" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<text x="84" y="92" class="m b" font-size="22"># ASUMM - Bike repair</text>
+<rect x="76" y="116" width="640" height="138" rx="10" fill="#E4ECFB" stroke="#2350B8" stroke-width="2"/>
+<text x="98" y="150" class="m b yo" font-size="19">## Human part</text>
+<text x="98" y="190" class="h" font-size="23">The point is the riding, not the repairing.</text>
+<text x="98" y="221" class="h" font-size="23">If a summary praises my discipline, it is wrong.</text>
+<rect x="76" y="270" width="640" height="282" rx="10" fill="#FDEFE3" stroke="#B84E08" stroke-width="2"/>
+<text x="98" y="304" class="m b ai" font-size="19">## AI part</text>
+<text x="98" y="336" class="m mu" font-size="17">&lt;!-- AI-SUMMARY:START --&gt;</text>
+<text x="98" y="370" class="m" font-size="18">- Money: 50 of 120 euros spent.</text>
+<text x="98" y="394" class="m" font-size="18">- Open: nothing says what was done about the squeak.</text>
+<text x="98" y="440" class="m b" font-size="17">**Sources** (recorded 2027-01-01)</text>
+<text x="98" y="468" class="m" font-size="17">- Projects/Bike plan.md · sha256:1e12ccd225e4</text>
+<text x="98" y="491" class="m" font-size="17">- Projects/Bike log.md · sha256:31bd2c356958</text>
+<text x="98" y="528" class="m mu" font-size="17">&lt;!-- AI-SUMMARY:END --&gt;</text>
+<path d="M780 128H752V185H724" fill="none" stroke="#2350B8" stroke-width="3" stroke-linejoin="round" marker-end="url(#y)"/>
+<text x="792" y="136" class="h b yo" font-size="24">The user&#x27;s part</text>
+<text x="792" y="168" class="s" font-size="20">The script leaves it alone.</text>
+<text x="792" y="195" class="s" font-size="20">If the two parts disagree,</text>
+<text x="792" y="222" class="s" font-size="20">this one counts.</text>
+<path d="M780 292H752V336H724" fill="none" stroke="#B84E08" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="792" y="300" class="s b ai" font-size="24">The AI&#x27;s block</text>
+<text x="792" y="332" class="s" font-size="20">Only the text between the</text>
+<text x="792" y="359" class="s" font-size="20">two markers is replaced.</text>
+<path d="M780 444H752V474H724" fill="none" stroke="#B84E08" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="792" y="452" class="s b ai" font-size="24">Fingerprints</text>
+<text x="792" y="484" class="s" font-size="20">When a source changes, the</text>
+<text x="792" y="511" class="s" font-size="20">scan says the summary may</text>
+<text x="792" y="538" class="s" font-size="20">be out of date.</text>
+<rect x="56" y="620" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="#CFD6E0" stroke-width="0"/>
+<text x="600.0" y="652" class="s mu" font-size="17" text-anchor="middle">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>
