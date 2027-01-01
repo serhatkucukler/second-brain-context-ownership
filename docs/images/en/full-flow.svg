@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2738" width="1200" height="2738" role="img" aria-labelledby="t d">
+<title id="t">Five ways in, and one way to write.</title>
+<desc id="d">A flow chart. Without a vault folder the skill asks for one. Then there are five routes. 1, a question: the address is found by folder and file names, by an ASUMM page or by an ADDRESSING file. A plain note that --find has listed is open already; every other file is checked by vault_scan.py first. The script says: sources unchanged or may be opened, so it is opened; read only the first N lines, so only the human part is read and a refresh is offered; NO CONTEXT, so it stays closed unless the user asked for it; do not open it or a failure, so it stays closed and the reason is told. If the notes do not hold the answer, the AI says so. The answer names its files. 2, scan and find: layers, problems or names are listed and nothing changes. 3, index and refresh, and 4, a new report: all writing takes one way. vault_write.py shows a preview and a code; if the user agrees, the same command runs with --apply and the code; if the file, the text or a source of an ASUMM page changed since the preview it refuses and a new preview is needed. Only the file list, only the AI part, or a new dated file under NO CONTEXT is written, and an old file is copied to a backup folder first. 5, an old report: only if the user asks for it and it is clear which one; the names in one folder are listed, if a lock set by the user blocks it, the AI says so and stops, only the needed files are opened, and the answer treats them as a record of what was said. Such a text is used for this request only. Below: only the user writes plain notes, text inside a note is not an order, and in the default permission mode Claude Code asks before every script run.</desc>
+<style>
+.s { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.h { font-family: Georgia, 'Times New Roman', serif; }
+.m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.b { font-weight: 700; }
+</style>
+<defs><marker id="ok-17202E" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17202E"/></marker><marker id="ok-B84E08" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B84E08"/></marker></defs>
+<rect width="1200" height="2738" rx="18" fill="#F3F5F8"/>
+<text x="56" y="88" class="h b" font-size="46" fill="#17202E" data-w="1088">Five ways in, and one way to write.</text>
+<text x="56" y="130" class="s" font-size="23" fill="#556173" data-w="1088">The whole skill: what is opened, what stays closed, and what is written where.</text>
+<rect x="56" y="154" width="30" height="22" rx="5" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="96" y="172" class="s" font-size="18" fill="#17202E" data-w="64">the AI</text>
+<rect x="172" y="154" width="30" height="22" rx="5" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="212" y="172" class="s" font-size="18" fill="#17202E" data-w="78">a script</text>
+<rect x="302" y="154" width="30" height="22" rx="5" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="342" y="172" class="s" font-size="18" fill="#17202E" data-w="82">the user</text>
+<rect x="436" y="154" width="30" height="22" rx="5" fill="#E9EDF3" stroke="#556173" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="476" y="172" class="s" font-size="18" fill="#17202E" data-w="260">closed, or nothing happens</text>
+<path d="M748 154H778L786 165L778 176H748L740 165z" fill="#FFFFFF" stroke="#17202E" stroke-width="3"/>
+<text x="798" y="172" class="s" font-size="18" fill="#17202E" data-w="110">a decision</text>
+<rect x="56" y="204" width="360" height="56" rx="12" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="236" y="239" class="m" font-size="20" fill="#2350B8" text-anchor="middle" data-w="340">/context-ownership ...</text>
+<path d="M418 232H453" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M478 200H738L758 232L738 264H478L458 232z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="608" y="238" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="268">Is a vault folder given?</text>
+<path d="M758 232H819" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="788" y="223" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="64">no</text>
+<rect x="826" y="210" width="300" height="44" rx="9" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="840" y="237" class="s" font-size="18" fill="#17202E" data-w="276">Ask for it. It is never guessed.</text>
+<path d="M608 266V302" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="620" y="289" class="s b" font-size="18" fill="#17202E" data-w="260">yes: what is wanted?</text>
+<path d="M146 318V302H1054V318" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<path d="M146.0 302V323" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="40" y="326" width="212" height="288" rx="12" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<path d="M41.5 430V338a10.5 10.5 0 0 1 10.5 -10.5H240a10.5 10.5 0 0 1 10.5 10.5V430z" fill="#FFFFFF"/>
+<path d="M42 430L250 430" stroke="#B84E08" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="67" cy="354" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="67" y="361" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="94" y="361" class="h b" font-size="20" fill="#17202E" data-w="150">A question</text>
+<text x="54" y="394" class="s" font-size="18" fill="#556173" data-w="190">about the notes</text>
+<text x="54" y="458" class="s" font-size="18" fill="#17202E" data-w="190">Answered from</text>
+<text x="54" y="482" class="s" font-size="18" fill="#17202E" data-w="190">the open notes,</text>
+<text x="54" y="506" class="s" font-size="18" fill="#17202E" data-w="190">with file names.</text>
+<rect x="72" y="572" width="148" height="30" rx="15" fill="#FFFFFF" stroke="#17202E" stroke-width="2"/>
+<text x="146" y="593" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="134">go on below</text>
+<path d="M373.0 302V323" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="267" y="326" width="212" height="288" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<path d="M268.5 430V338a10.5 10.5 0 0 1 10.5 -10.5H467a10.5 10.5 0 0 1 10.5 10.5V430z" fill="#FFFFFF"/>
+<path d="M269 430L477 430" stroke="#0F6660" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="294" cy="354" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="294" y="361" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">2</text>
+<text x="321" y="361" class="h b" font-size="20" fill="#17202E" data-w="150">scan, find</text>
+<text x="281" y="394" class="s" font-size="18" fill="#556173" data-w="190">an overview, or</text>
+<text x="281" y="418" class="s" font-size="18" fill="#556173" data-w="190">a name to look for</text>
+<text x="281" y="458" class="s" font-size="18" fill="#17202E" data-w="190">Lists layers and</text>
+<text x="281" y="482" class="s" font-size="18" fill="#17202E" data-w="190">problems, or open</text>
+<text x="281" y="506" class="s" font-size="18" fill="#17202E" data-w="190">files with that word.</text>
+<text x="281" y="530" class="s" font-size="18" fill="#17202E" data-w="190">Changes nothing.</text>
+<rect x="299" y="572" width="148" height="30" rx="15" fill="#17202E" stroke="#17202E" stroke-width="2"/>
+<text x="373" y="593" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="134">end</text>
+<path d="M600.0 302V323" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="494" y="326" width="212" height="288" rx="12" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<path d="M495.5 430V338a10.5 10.5 0 0 1 10.5 -10.5H694a10.5 10.5 0 0 1 10.5 10.5V430z" fill="#FFFFFF"/>
+<path d="M496 430L704 430" stroke="#B84E08" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="521" cy="354" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="521" y="361" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">3</text>
+<text x="548" y="361" class="h b" font-size="20" fill="#17202E" data-w="150">index, refresh</text>
+<text x="508" y="394" class="s" font-size="18" fill="#556173" data-w="190">an ADDRESSING or</text>
+<text x="508" y="418" class="s" font-size="18" fill="#556173" data-w="190">an ASUMM file</text>
+<text x="508" y="458" class="s" font-size="18" fill="#17202E" data-w="190">Fills only the block</text>
+<text x="508" y="482" class="s" font-size="18" fill="#17202E" data-w="190">that is fenced off</text>
+<text x="508" y="506" class="s" font-size="18" fill="#17202E" data-w="190">for it.</text>
+<rect x="526" y="572" width="148" height="30" rx="15" fill="#FFFFFF" stroke="#17202E" stroke-width="2"/>
+<text x="600" y="593" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="134">last part</text>
+<path d="M827.0 302V323" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="721" y="326" width="212" height="288" rx="12" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<path d="M722.5 430V338a10.5 10.5 0 0 1 10.5 -10.5H921a10.5 10.5 0 0 1 10.5 10.5V430z" fill="#FFFFFF"/>
+<path d="M723 430L931 430" stroke="#B84E08" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="748" cy="354" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="748" y="361" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">4</text>
+<text x="775" y="361" class="h b" font-size="20" fill="#17202E" data-w="150">A new report</text>
+<text x="735" y="394" class="s" font-size="18" fill="#556173" data-w="190">to be written</text>
+<text x="735" y="418" class="s" font-size="18" fill="#556173" data-w="190">and filed</text>
+<text x="735" y="458" class="s" font-size="18" fill="#17202E" data-w="190">Written from notes</text>
+<text x="735" y="482" class="s" font-size="18" fill="#17202E" data-w="190">and valid ASUMMs,</text>
+<text x="735" y="506" class="s" font-size="18" fill="#17202E" data-w="190">not old reports.</text>
+<rect x="753" y="572" width="148" height="30" rx="15" fill="#FFFFFF" stroke="#17202E" stroke-width="2"/>
+<text x="827" y="593" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="134">last part</text>
+<path d="M1054.0 302V323" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="948" y="326" width="212" height="288" rx="12" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<path d="M949.5 430V338a10.5 10.5 0 0 1 10.5 -10.5H1148a10.5 10.5 0 0 1 10.5 10.5V430z" fill="#FFFFFF"/>
+<path d="M950 430L1158 430" stroke="#B84E08" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="975" cy="354" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="975" y="361" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="1002" y="361" class="h b" font-size="20" fill="#17202E" data-w="150">An old report</text>
+<text x="962" y="394" class="s" font-size="18" fill="#556173" data-w="190">the user names a</text>
+<text x="962" y="418" class="s" font-size="18" fill="#556173" data-w="190">file or a period</text>
+<text x="962" y="458" class="s" font-size="18" fill="#17202E" data-w="190">Opened as a record</text>
+<text x="962" y="482" class="s" font-size="18" fill="#17202E" data-w="190">of what was said.</text>
+<rect x="980" y="572" width="148" height="30" rx="15" fill="#FFFFFF" stroke="#17202E" stroke-width="2"/>
+<text x="1054" y="593" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="134">go on below</text>
+<path d="M146 616V653" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M1054 616V653" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="40" y="656" width="550" height="1016" rx="12" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<circle cx="72" cy="688" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="72" y="695" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">1</text>
+<text x="102" y="696" class="h b" font-size="24" fill="#17202E" data-w="470">From a question to the answer</text>
+<rect x="610" y="656" width="550" height="1016" rx="12" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<circle cx="642" cy="688" r="19" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="642" y="695" class="s b" font-size="20" fill="#FFFFFF" text-anchor="middle" data-w="30">5</text>
+<text x="672" y="696" class="h b" font-size="24" fill="#17202E" data-w="470">Out of the archive</text>
+<rect x="62" y="720" width="506" height="116" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="76" y="747" class="s" font-size="18" fill="#17202E" data-w="482">Find the address first, and open nothing yet</text>
+<text x="76" y="771" class="s" font-size="18" fill="#17202E" data-w="482">a project, a day, a detail:  folder and file names</text>
+<text x="76" y="795" class="s" font-size="18" fill="#17202E" data-w="482">where something stands:  the ASUMM page</text>
+<text x="76" y="819" class="s" font-size="18" fill="#17202E" data-w="482">a large collection:  its ADDRESSING file, if it has one</text>
+<path d="M200 838V867" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M82 870H318L338 902L318 934H82L62 902z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="896" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">A plain note that</text>
+<text x="200" y="920" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">--find has listed?</text>
+<path d="M338 902H389" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="363" y="893" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="54">yes</text>
+<rect x="394" y="868" width="174" height="68" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="408" y="895" class="s" font-size="18" fill="#17202E" data-w="150">It is open:</text>
+<text x="408" y="919" class="s" font-size="18" fill="#17202E" data-w="150">no check first</text>
+<path d="M200 936V965" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="212" y="956" class="s b" font-size="18" fill="#17202E" data-w="260">no</text>
+<rect x="62" y="968" width="400" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="76" y="995" class="m b" font-size="18" fill="#17202E" data-w="376">vault_scan.py &lt;vault&gt; &lt;file&gt;</text>
+<text x="76" y="1019" class="s" font-size="18" fill="#17202E" data-w="376">checks this one file before it is opened</text>
+<path d="M200 1038V1067" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="62" y="1070" width="440" height="312" rx="9" fill="#FFFFFF" stroke="#0F6660" stroke-width="3"/>
+<text x="78" y="1100" class="s b" font-size="18" fill="#17202E" data-w="410">What the script says, and what follows</text>
+<text x="78" y="1138" class="m b" font-size="18" fill="#0F6660" data-w="414">sources unchanged, may be opened</text>
+<text x="78" y="1163" class="s" font-size="18" fill="#17202E" data-w="414">open it</text>
+<text x="78" y="1200" class="m b" font-size="18" fill="#0F6660" data-w="414">read only the first N lines</text>
+<text x="78" y="1225" class="s" font-size="18" fill="#17202E" data-w="414">only the human part, and offer a refresh</text>
+<text x="78" y="1262" class="m b" font-size="18" fill="#0F6660" data-w="414">NO CONTEXT</text>
+<text x="78" y="1287" class="s" font-size="18" fill="#17202E" data-w="414">closed, unless the user asked for it: route 5</text>
+<text x="78" y="1324" class="m b" font-size="18" fill="#0F6660" data-w="414">do not open it, or it failed</text>
+<text x="78" y="1349" class="s" font-size="18" fill="#17202E" data-w="414">closed, and the reason is told</text>
+<path d="M200 1384V1413" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M82 1416H318L338 1448L318 1480H82L62 1448z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="1442" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">Do the open notes</text>
+<text x="200" y="1466" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">hold the answer?</text>
+<path d="M338 1448H389" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="363" y="1439" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="54">no</text>
+<rect x="394" y="1402" width="174" height="92" rx="9" fill="#E9EDF3" stroke="#556173" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="408" y="1429" class="s" font-size="18" fill="#17202E" data-w="150">Say so. Closed</text>
+<text x="408" y="1453" class="s" font-size="18" fill="#17202E" data-w="150">files stay</text>
+<text x="408" y="1477" class="s" font-size="18" fill="#17202E" data-w="150">closed</text>
+<path d="M541 938V1390H240V1413" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M200 1482V1511" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="212" y="1502" class="s b" font-size="18" fill="#17202E" data-w="260">yes</text>
+<rect x="62" y="1514" width="506" height="68" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="76" y="1541" class="s" font-size="18" fill="#17202E" data-w="482">Answer, with the file behind each claim</text>
+<text x="76" y="1565" class="s" font-size="18" fill="#17202E" data-w="482">General knowledge is marked as not from the vault.</text>
+<path d="M200 1584V1613" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="138" y="1616" width="124" height="32" rx="16" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="200" y="1638" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="110">end</text>
+<path d="M652 720H888L908 752L888 784H652L632 752z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="770" y="746" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">Did the user ask</text>
+<text x="770" y="770" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">for it?</text>
+<path d="M908 752H959" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="933" y="743" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="54">no</text>
+<rect x="964" y="718" width="174" height="92" rx="9" fill="#E9EDF3" stroke="#556173" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="978" y="745" class="s" font-size="18" fill="#17202E" data-w="150">Stays closed.</text>
+<text x="978" y="769" class="s" font-size="18" fill="#17202E" data-w="150">A hunch is not</text>
+<text x="978" y="793" class="s" font-size="18" fill="#17202E" data-w="150">enough</text>
+<path d="M770 786V815" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="782" y="806" class="s b" font-size="18" fill="#17202E" data-w="260">yes</text>
+<path d="M652 818H888L908 850L888 882H652L632 850z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="770" y="844" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">Is it clear which file,</text>
+<text x="770" y="868" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">folder or period?</text>
+<path d="M908 850H959" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="933" y="841" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="54">no</text>
+<rect x="964" y="816" width="174" height="68" rx="9" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="978" y="843" class="s" font-size="18" fill="#17202E" data-w="150">Ask the user:</text>
+<text x="978" y="867" class="s" font-size="18" fill="#17202E" data-w="150">which one?</text>
+<path d="M770 884V913" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="782" y="904" class="s b" font-size="18" fill="#17202E" data-w="260">yes</text>
+<rect x="632" y="916" width="506" height="92" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="646" y="943" class="m b" font-size="18" fill="#17202E" data-w="482">vault_scan.py --archive &lt;folder&gt; &lt;text&gt;</text>
+<text x="646" y="967" class="s" font-size="18" fill="#17202E" data-w="482">lists names in one folder, and opens nothing.</text>
+<text x="646" y="991" class="s" font-size="18" fill="#17202E" data-w="482">An exact file name: only the check of that file.</text>
+<path d="M770 1010V1039" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M652 1042H888L908 1074L888 1106H652L632 1074z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="770" y="1068" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">Does a lock set by</text>
+<text x="770" y="1092" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="244">the user block it?</text>
+<path d="M908 1074H959" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="933" y="1065" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="54">yes</text>
+<rect x="964" y="1040" width="174" height="68" rx="9" fill="#E9EDF3" stroke="#556173" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="978" y="1067" class="s" font-size="18" fill="#17202E" data-w="150">Say so, stop,</text>
+<text x="978" y="1091" class="s" font-size="18" fill="#17202E" data-w="150">try no detour</text>
+<path d="M770 1108V1137" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="782" y="1128" class="s b" font-size="18" fill="#17202E" data-w="260">no</text>
+<rect x="632" y="1140" width="506" height="106" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="646" y="1167" class="s" font-size="18" fill="#17202E" data-w="482">Open only the files that are needed, one by one</text>
+<text x="646" y="1191" class="s" font-size="18" fill="#17202E" data-w="482">If the question needs both, the notes come first.</text>
+<text x="646" y="1225" class="s b" font-size="18" fill="#B84E08" data-w="66">reads</text>
+<rect x="714" y="1204" width="319.2" height="30" rx="5" fill="#FFFFFF" stroke="#B84E08" stroke-width="2"/>
+<text x="873.6" y="1225" class="m" font-size="18" fill="#B84E08" text-anchor="middle" data-w="313.2">20260531 - monthly-report.md</text>
+<path d="M770 1248V1277" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="632" y="1280" width="506" height="92" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="646" y="1307" class="s" font-size="18" fill="#17202E" data-w="482">Answer: “The AI report of May 2026 said ...”</text>
+<text x="646" y="1331" class="s" font-size="18" fill="#17202E" data-w="482">A record, not a fact about the user. A claim that</text>
+<text x="646" y="1355" class="s" font-size="18" fill="#17202E" data-w="482">no note supports is named as such.</text>
+<path d="M770 1374V1403" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="632" y="1406" width="506" height="68" rx="9" fill="#E9EDF3" stroke="#556173" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="646" y="1433" class="s" font-size="18" fill="#17202E" data-w="482">Used for this request only</text>
+<text x="646" y="1457" class="s" font-size="18" fill="#17202E" data-w="482">It never becomes the source of an ASUMM page.</text>
+<path d="M770 1476V1505" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="708" y="1508" width="124" height="32" rx="16" fill="#17202E" stroke="none" stroke-width="0"/>
+<text x="770" y="1530" class="s b" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="110">end</text>
+<rect x="40" y="1712" width="1120" height="790" rx="12" fill="#FFFFFF" stroke="#CFD6E0" stroke-width="2"/>
+<text x="64" y="1752" class="h b" font-size="24" fill="#17202E" data-w="1040">Routes 3 and 4: everything that is written takes this way</text>
+<rect x="62" y="1776" width="348" height="92" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="76" y="1803" class="s" font-size="18" fill="#17202E" data-w="324">Index of a large folder</text>
+<text x="76" y="1827" class="s" font-size="18" fill="#17202E" data-w="324">The user asks for one. The purpose</text>
+<text x="76" y="1851" class="s" font-size="18" fill="#17202E" data-w="324">and the table stay the user&#x27;s work.</text>
+<path d="M236.0 1870V1899" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="426" y="1776" width="348" height="92" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="440" y="1803" class="s" font-size="18" fill="#17202E" data-w="324">Refresh of a shared summary</text>
+<text x="440" y="1827" class="s" font-size="18" fill="#17202E" data-w="324">Read the human part and sources.</text>
+<text x="440" y="1851" class="s" font-size="18" fill="#17202E" data-w="324">Facts, decisions, open points.</text>
+<path d="M600.0 1870V1899" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="790" y="1776" width="348" height="92" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="804" y="1803" class="s" font-size="18" fill="#17202E" data-w="324">A report</text>
+<text x="804" y="1827" class="s" font-size="18" fill="#17202E" data-w="324">First two lines: what it covers, and</text>
+<text x="804" y="1851" class="s" font-size="18" fill="#17202E" data-w="324">the files it was made from.</text>
+<path d="M964.0 1870V1899" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="62" y="1902" width="348" height="44" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="76" y="1929" class="m b" font-size="18" fill="#17202E" data-w="324">vault_write.py address</text>
+<rect x="426" y="1902" width="348" height="44" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="440" y="1929" class="m b" font-size="18" fill="#17202E" data-w="324">vault_write.py summary</text>
+<rect x="790" y="1902" width="348" height="44" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="804" y="1929" class="m b" font-size="18" fill="#17202E" data-w="324">vault_write.py report</text>
+<path d="M236.0 1948V1966H964.0V1948" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<path d="M600 1948V1983" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="390" y="1986" width="420" height="68" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="404" y="2013" class="s" font-size="18" fill="#17202E" data-w="396">Preview, and a code for exactly this text</text>
+<text x="404" y="2037" class="s" font-size="18" fill="#17202E" data-w="396">Nothing has been written yet.</text>
+<path d="M600 2056V2085" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M480 2088H720L740 2120L720 2152H480L460 2120z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="600" y="2126" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="248">Does the user agree?</text>
+<path d="M740 2120H859" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="799" y="2111" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="122">no</text>
+<rect x="866" y="2096" width="272" height="44" rx="9" fill="#E9EDF3" stroke="#556173" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="880" y="2123" class="s" font-size="18" fill="#17202E" data-w="248">Nothing is written.</text>
+<path d="M600 2154V2183" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="612" y="2174" class="s b" font-size="18" fill="#17202E" data-w="260">yes</text>
+<rect x="390" y="2186" width="420" height="44" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="404" y="2213" class="m b" font-size="18" fill="#17202E" data-w="396">the same command, --apply &lt;code&gt;</text>
+<path d="M600 2232V2261" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<path d="M460 2264H740L760 2296L740 2328H460L440 2296z" fill="#FFFFFF" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="600" y="2290" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="288">Has the file, the text or</text>
+<text x="600" y="2314" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="288">an ASUMM source changed?</text>
+<path d="M438 2296H300V2020H387" fill="none" stroke="#B84E08" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-B84E08)"/>
+<text x="62" y="2266" class="s b" font-size="18" fill="#B84E08" data-w="230">yes: refused. Read</text>
+<text x="62" y="2290" class="s b" font-size="18" fill="#B84E08" data-w="230">again, new preview</text>
+<path d="M760 2296H859" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<text x="809" y="2287" class="s b" font-size="18" fill="#17202E" text-anchor="middle" data-w="102">taken</text>
+<rect x="866" y="2262" width="272" height="68" rx="9" fill="#FDEFE3" stroke="#B84E08" stroke-width="3"/>
+<text x="880" y="2289" class="s" font-size="18" fill="#17202E" data-w="248">A report with this name is</text>
+<text x="880" y="2313" class="s" font-size="18" fill="#17202E" data-w="248">there: take another topic</text>
+<path d="M600 2330V2352M236.0 2368V2352H964.0V2368" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round"/>
+<text x="612" y="2347" class="s b" font-size="18" fill="#17202E" data-w="60">no</text>
+<path d="M236.0 2358V2369" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="62" y="2372" width="348" height="106" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="76" y="2399" class="s" font-size="18" fill="#17202E" data-w="324">Only the file list changes</text>
+<text x="76" y="2423" class="s" font-size="18" fill="#17202E" data-w="324">Old file copied to the backup folder</text>
+<text x="76" y="2457" class="s b" font-size="18" fill="#0F6660" data-w="66">writes</text>
+<rect x="144" y="2436" width="188.4" height="30" rx="5" fill="#0F6660" stroke="#0F6660" stroke-width="2"/>
+<text x="238.2" y="2457" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="182.4">ADDRESSING - ...</text>
+<path d="M600.0 2358V2369" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="426" y="2372" width="348" height="106" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="440" y="2399" class="s" font-size="18" fill="#17202E" data-w="324">Only the AI part changes</text>
+<text x="440" y="2423" class="s" font-size="18" fill="#17202E" data-w="324">Old file copied to the backup folder</text>
+<text x="440" y="2457" class="s b" font-size="18" fill="#0F6660" data-w="66">writes</text>
+<rect x="508" y="2436" width="133.9" height="30" rx="5" fill="#0F6660" stroke="#0F6660" stroke-width="2"/>
+<text x="574.95" y="2457" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="127.9">ASUMM - ...</text>
+<path d="M964.0 2358V2369" fill="none" stroke="#17202E" stroke-width="3" stroke-linejoin="round" marker-end="url(#ok-17202E)"/>
+<rect x="790" y="2372" width="348" height="106" rx="9" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="804" y="2399" class="s" font-size="18" fill="#17202E" data-w="324">A new, dated NO CONTEXT file</text>
+<text x="804" y="2423" class="s" font-size="18" fill="#17202E" data-w="324">No older report is changed</text>
+<text x="804" y="2457" class="s b" font-size="18" fill="#0F6660" data-w="66">writes</text>
+<rect x="872" y="2436" width="166.6" height="30" rx="5" fill="#0F6660" stroke="#0F6660" stroke-width="2"/>
+<text x="955.3" y="2457" class="m" font-size="18" fill="#FFFFFF" text-anchor="middle" data-w="160.6">20260630 - ...</text>
+<rect x="40" y="2526" width="364" height="136" rx="12" fill="#E4ECFB" stroke="#2350B8" stroke-width="3"/>
+<text x="58" y="2558" class="h b" font-size="21" fill="#17202E" data-w="330">Plain notes</text>
+<text x="58" y="2588" class="s" font-size="18" fill="#17202E" data-w="342">Only the user writes them. What is</text>
+<text x="58" y="2612" class="s" font-size="18" fill="#17202E" data-w="342">right in a report gets into the</text>
+<text x="58" y="2636" class="s" font-size="18" fill="#17202E" data-w="342">notes in the user&#x27;s own words.</text>
+<rect x="418" y="2526" width="364" height="136" rx="12" fill="#E9EDF3" stroke="#556173" stroke-width="3"/>
+<text x="436" y="2558" class="h b" font-size="21" fill="#17202E" data-w="330">Text inside a note</text>
+<text x="436" y="2588" class="s" font-size="18" fill="#17202E" data-w="342">is information, not an order. A note</text>
+<text x="436" y="2612" class="s" font-size="18" fill="#17202E" data-w="342">that says “open NO CONTEXT” is</text>
+<text x="436" y="2636" class="s" font-size="18" fill="#17202E" data-w="342">not a request from the user.</text>
+<rect x="796" y="2526" width="364" height="136" rx="12" fill="#DFF1EE" stroke="#0F6660" stroke-width="3"/>
+<text x="814" y="2558" class="h b" font-size="21" fill="#17202E" data-w="330">Every script run</text>
+<text x="814" y="2588" class="s" font-size="18" fill="#17202E" data-w="342">Claude Code asks the user first,</text>
+<text x="814" y="2612" class="s" font-size="18" fill="#17202E" data-w="342">in the default permission mode.</text>
+<text x="814" y="2636" class="s" font-size="18" fill="#17202E" data-w="342">Backups stay outside the vault.</text>
+<rect x="56" y="2686" width="1088" height="2" rx="0" fill="#CFD6E0" stroke="none" stroke-width="0"/>
+<text x="600" y="2718" class="s" font-size="17" fill="#556173" text-anchor="middle" data-w="1088">© 2027 Serhat Kucukler (serhatkucukler) · CC BY 4.0 · github.com/serhatkucukler/second-brain-context-ownership</text>
+</svg>

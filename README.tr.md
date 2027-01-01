@@ -1,4 +1,4 @@
-# second-brain-context-ownership
+# Second Brain Context Ownership: yapay zekânın yazdıkları Obsidian notlarından ayrı durur
 
 ## Giriş
 
@@ -16,7 +16,7 @@
 
 Dosya daha açılmadan adı iki şeyi gösterir: buraya kim yazar, yapay zekâ bunu kendiliğinden okur mu?
 
-Devamı: [Temel fikir](#temel-fikir) · [Klasörler ve dosya adları](#klasörler-ve-dosya-adları) · [Katmanlar](#katmanlar-tek-tek) · [Hiçbir şey kurmadan başlamak](#hiçbir-şey-kurmadan-başlamak) · [Kurulum](#kurulum) · [Yapay zekâ modelleri için kurallar](#yapay-zekâ-modelleri-için-kurallar)
+Devamı: [Kurulum](#kurulum) · [Temel fikir](#temel-fikir) · [Klasörler ve dosya adları](#klasörler-ve-dosya-adları) · [Katmanlar](#katmanlar-tek-tek) · [Hiçbir şey kurmadan başlamak](#hiçbir-şey-kurmadan-başlamak) · [Yapay zekâ modelleri için kurallar](#yapay-zekâ-modelleri-için-kurallar) · [Sekiz adım](#baştan-sona-sekiz-adım) · [Bütün yollar](#bütün-yollar-ve-kararlar) · [Katkı](#katkı)
 
 ![İki yazarlı bir kütüphane. 1: Büyük rafın üstünde ADDRESSING tabelası asılı, neyin nerede olduğunu söylüyor; küçük rafta tabelaya gerek yok. 2: Raftaki kitaplar düz notlardır; yalnız kullanıcı yazar, yapay zekâ okuyabilir ama düzenleyemez. 3: Kullanıcı ile yapay zekânın arasındaki masada ASUMM adlı bir sayfa durur, ikisinin de orada birer bölümü vardır. 4: Yapay zekâ kendi raporlarını NO CONTEXT adlı arşiv dolabına tarihiyle kaldırır; kullanıcı isteyince rapor oradan çıkar.](docs/images/en/library.svg)
 
@@ -29,6 +29,30 @@ Devamı: [Temel fikir](#temel-fikir) · [Klasörler ve dosya adları](#klasörle
 - **ADDRESSING büyük bir birikimin haritasıdır.** Çok dosyalı, alt klasörlü bir bilgi birikimi kurulan yerde kısa bir indeks, hangi sorunun hangi nota gittiğini söyler. Klasörlerin çoğunda gerekmez.
 
 *Context* (bağlam), yapay zekânın cevap verirken önünde duran her şeydir. NO CONTEXT etiketi de şunu söyler: istenmedikçe bu, yapay zekânın önüne konmaz.
+
+## Kurulum
+
+[Claude Code](https://claude.com/claude-code) ve Python 3.9 ya da daha yenisi gerekir. İki script de yalnız standart kütüphaneyi kullanır.
+
+Zaten `~/.claude/skills/context-ownership` adlı bir klasör varsa önce başka yere taşınmalıdır, çünkü kopyalama içindeki dosyaların üzerine yazar.
+
+```bash
+git clone https://github.com/serhatkucukler/second-brain-context-ownership
+mkdir -p ~/.claude/skills
+cp -R second-brain-context-ownership/skills/context-ownership ~/.claude/skills/
+```
+
+Bu komutlar `~/.claude/skills/` içine tek bir klasör kopyalar. `/context-ownership` komutu listede görünmezse Claude Code'u yeniden başlatmak gerekir.
+
+**Oldu mu?** Kurulan script'e örnek vault taratılır:
+
+```bash
+python3 ~/.claude/skills/context-ownership/scripts/vault_scan.py second-brain-context-ownership/examples/demo-vault
+```
+
+Son satırda `problems: 0` görülmelidir. Görülmezse önce Python sürümüne bakılır: `python3 --version` en az 3.9 göstermelidir.
+
+**Yeni sürüm.** `git -C second-brain-context-ownership pull` çalıştırılır, kurulu `context-ownership` klasörü `~/.claude/skills` dışına taşınır ve kopyalama yinelenir. Elle değiştirilmiş kural varsa eski klasörden aktarılır. Vault'taki notlar olduğu gibi kalır. Örnek vault'ta deneme yapıldıysa bunun yerine indirilmiş depo klasörü başka yere taşınır ve depo yeniden indirilir, çünkü değişmiş dosyalar güncellemeyi durdurabilir.
 
 ## Temel fikir
 
@@ -440,19 +464,39 @@ Büyük bir bilgi klasörü varsa sonradan oraya bir `ADDRESSING` dosyası eklen
 - Özetin doğru olup olmadığına bakmaz. Kaynakların değişip değişmediğine bakar.
 - Anlam araması içermez.
 
-## Kurulum
+## Baştan sona sekiz adım
 
-[Claude Code](https://claude.com/claude-code) ve Python 3.9 ya da daha yenisi gerekir. İki script de yalnız standart kütüphaneyi kullanır.
+![Uydurma bisiklet notlarıyla, iki sırada döngü oluşturan sekiz numaralı adım. 1, kullanıcı düz notlarını yazar, örneğin bütçesi 120 avro olan bir bisiklet planı. 2, bisiklet bütçesinden ne kaldığını sorar. 3, yapay zekâ adlara bakar: Bike plan ve Bike log uyar, yanlarındaki NO CONTEXT dosyası kapalı kalır. 4, yalnız bu iki notu açar. 5, cevap verir: 120 avrodan 70'i kaldı, kaynak Bike plan ve Bike log. 6, kullanıcı rapor isterse rapor tarihiyle NO CONTEXT dolabına girer. 7, doğru olanı kullanıcı kendi sözüyle düz bir nota yazar. 8, ortak ASUMM sayfası notlardan yenilenir; bir bölümü kullanıcının, bir bölümü yapay zekânındır. Sonraki soru yine notlardan başlar.](docs/images/en/start-to-end.svg)
 
-Zaten `~/.claude/skills/context-ownership` adlı bir klasör varsa önce başka yere taşınmalıdır, çünkü kopyalama içindeki dosyaların üzerine yazar.
+*Resim: sekiz adım bir döngüdür, çünkü sonraki soru son cevaptan değil kullanıcının notlarından başlar.*
 
-```bash
-git clone https://github.com/serhatkucukler/second-brain-context-ownership
-mkdir -p ~/.claude/skills
-cp -R second-brain-context-ownership/skills/context-ownership ~/.claude/skills/
-```
+| Adım | Kim | Ne olur | Dosyalar |
+|---|---|---|---|
+| 1. Kullanıcı yazar | Kullanıcı | Düz notlar yazar; burada 120 avroluk bir plan, 46 ve 4 avroluk bir günlük | `Bike plan.md`, `Bike log.md` |
+| 2. Kullanıcı sorar | Kullanıcı | `/context-ownership demo-vault how much of the bike budget is left?` yazar | Yok |
+| 3. Önce adlar | Yapay zekâ, kodla | Klasör ve dosya adlarına bakar; `NO CONTEXT - loose ideas for the bike.md` kapalı kalır | Yok |
+| 4. İki not açılır | Yapay zekâ | Yalnız uyan iki notu açar | Yalnız okunur |
+| 5. Cevap | Yapay zekâ | "120 avrodan 70'i kaldı", iki dosyanın adıyla | Yok |
+| 6. Rapor dosyalanır | Yapay zekâ, kodla | Yalnız kullanıcı rapor isterse: önce önizleme, kullanıcı onaylayınca dosya | NO CONTEXT altında tarihli yeni dosya |
+| 7. Kendi sözüyle | Kullanıcı | Raporda doğru olanı düz bir nota yazar | Kullanıcının değiştirdiği `Bike log.md` |
+| 8. Sayfa yenilenir | Yapay zekâ, kodla | İstenince ASUMM sayfasındaki kendi bölümünü, önizlemeden sonra, notlardan yeniden yazar | `ASUMM - Bike repair.md` dosyasının yalnız yapay zekâ bölümü |
 
-Bu komutlar `~/.claude/skills/` içine tek bir klasör kopyalar. Komut listede görünmezse Claude Code'u yeniden başlatmak gerekir.
+## Bütün yollar ve kararlar
+
+Sekiz adım, her şeyin yolunda gittiği bir soruyu gösterir. Bu şemada öteki dönemeçler de var.
+
+![Skill'in tamamını gösteren uzun bir akış şeması. Vault klasörü verilmediyse skill sorar. Sonra beş yol var. 1, soru: adres, adlardan, ASUMM sayfasından ya da ADDRESSING dosyasından bulunur. --find'ın listelediği düz not açıktır; öteki her dosyayı önce vault_scan.py denetler. Kaynaklar değişmemiş ya da açılabilir: açılır. Yalnız ilk N satır: yalnız insan bölümü okunur, yenileme önerilir. NO CONTEXT: kullanıcı istemediyse kapalı. Açma ya da hata: kapalı, nedeni söylenir. Cevap notlarda yoksa yapay zekâ bunu söyler. 2, scan ve find katmanları, sorunları ya da adları listeler, bir şey değiştirmez. 3, index ve refresh ile 4, yeni rapor tek yoldan yazılır: kodlu önizleme, kullanıcının onayı, aynı komutun --apply ve kodla koşulması, arada dosya, metin ya da bir ASUMM kaynağı değiştiyse ret. Eski dosya önce yedek klasörüne kopyalanır. 5, eski rapor yalnız kullanıcı isterse ve hangisi olduğu belliyse açılır; kullanıcının koyduğu kilit engellerse yapay zekâ bunu söyler ve durur. Cevap onu söylenmiş bir sözün kaydı sayar, yalnız bu istekte kullanır. Alttaki üç kutu: düz notları yalnız kullanıcı yazar, notun içindeki yazı emir değildir, Claude Code varsayılan izin modunda her kod koşusundan önce sorar.](docs/images/en/full-flow.svg)
+
+*Resim: beş yol ve yazılan her şey için tek yol. The AI: yapay zekâ, a script: kod, the user: kullanıcı, closed, or nothing happens: kapalı kalan ya da bir şey olmayan, a decision: karar.*
+
+[Şemayı tam boy aç](docs/images/en/full-flow.svg). Beş yol en üstte. Soru sol şeritte, eski rapor sağ şeritte, yazılan her şey en alttaki geniş bölümde devam eder.
+
+| Durum | Skill'e ne söylenir | Kullanıcı ne görür |
+|---|---|---|
+| Cevap açık notlarda yok | Bunu söyle, kapalı dosyaları kapalı bırak | Bir soru: hangi NO CONTEXT dosyası açılsın, açılacaksa |
+| ASUMM sayfasının kaynakları değişmiş | Yalnız insan bölümünü oku | Sayfanın güncelliğini yitirdiği notu ve yenileme önerisi |
+| Önizlemeden sonra dosya, metin ya da bir ASUMM kaynağı değişmiş | Kod reddeder; yeniden oku, yeni önizleme göster | Yeni bir önizleme; henüz bir şey yazılmamıştır |
+| Kullanıcının koyduğu kilit dosyayı engelliyor | Dur, başka yol deneme | Dosyanın neden kapalı kaldığı |
 
 ## Kullanım
 
@@ -485,6 +529,9 @@ Cevap yalnız açık notlardan gelmeli. Örnek vault'taki mayıs raporu "remarka
 ```
 
 Bu kez yapay zekâ yalnız o raporu açmalı ve yazanı kullanıcı hakkında bir bilgi diye değil, bir yapay zekânın mayısta yazdığı metin diye aktarmalı.
+
+<details>
+<summary><strong>Script'leri tek başına kullanmak</strong></summary>
 
 Script'ler tek başına da çalışır. `second-brain-context-ownership` klasörünün içindeyken:
 
@@ -535,6 +582,8 @@ python3 skills/context-ownership/scripts/vault_scan.py examples/demo-vault --arc
 ```bash
 python3 skills/context-ownership/scripts/vault_write.py address examples/demo-vault "Bike Know-how"
 ```
+
+</details>
 
 ## Yapay zekâ modelleri için kurallar
 
@@ -612,18 +661,22 @@ Andrej Karpathy'nin [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893
 
 Fark yazarda. Orada wiki'yi yapay zekâ yazar ve günceller, kullanıcı nadiren yazar; iyi cevaplar da yeni sayfa olarak wiki'ye geri konabilir. Burada notlar kullanıcının kalır, özet ortaktır, saklanacak cevap ise tarihli bir kayıt olarak NO CONTEXT altına gider. Kendi kendine büyüyen bir wiki isteyen kullanıcıya o fikir uyar. Vault'u kendi düşünceleri olan ve öyle kalsın isteyen kullanıcıya bu düzen uyar. NO CONTEXT etiketi ikisinde de işe yarar.
 
+## Katkı
+
+Issue ve pull request açılabilir, Türkçe ya da İngilizce. Katkı için kod bilmek gerekmez.
+
+- **Kodsuz:** taramanın yanlış okuduğu uydurma bir dosya adı, iki README arasında bir anlam farkı ya da testlerin Windows veya Linux'taki sonucu.
+- **Kodla:** `vault_scan.py` ya da `vault_write.py` için başarısız bir test ve düzeltmesi. Testler `python3 -m unittest discover -s tests` ile çalışır.
+
+Küçük düzeltme doğrudan pull request olabilir. Yeni bir kural ya da etiket için önce [issue](https://github.com/serhatkucukler/second-brain-context-ownership/issues/new/choose) açılır. Kabul edilen değişiklik sonraki sürümle yayımlanır ve katkı verenin adı orada anılır.
+
+Pull request açan kişi, işin kendisine ait olduğunu ya da kaynağını belirttiğini onaylar ve onu bu deponun lisansıyla paylaşır. Issue'lar herkese açıktır, kişisel veri ve özel metin eklenmez.
+
 ## Lisans ve atıf
 
 © 2027 [Serhat Kucukler](https://www.linkedin.com/in/serhatkucukler/) (serhatkucukler) · [CC BY 4.0](LICENSE)
 
-Bu çalışma ticari amaçla da kullanılabilir, paylaşılabilir ve değiştirilebilir. Şartı şu: **serhatkucukler** adına atıf yapılır, lisansa bağlantı verilir, neyin değiştiği yazılır. Kopyalanabilecek atıf satırı:
-
-```
-"second-brain-context-ownership" by Serhat Kucukler (serhatkucukler),
-https://www.linkedin.com/in/serhatkucukler/,
-https://github.com/serhatkucukler/second-brain-context-ownership,
-licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-```
+Bu çalışma ticari amaçla da kullanılabilir, paylaşılabilir ve değiştirilebilir. Şartı şu: **serhatkucukler** adına atıf yapılır, lisansa bağlantı verilir, neyin değiştiği yazılır.
 
 Sistem, zamanla geliştiği kişisel bir vault'tan geliyor. Script'ler, örnek vault ve görseller bu depo için hazırlandı; görselleri Claude çizdi, içlerindeki yazılar İngilizcedir. Üçüncü taraf kod içermez.
 

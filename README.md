@@ -1,4 +1,4 @@
-# second-brain-context-ownership
+# Second Brain Context Ownership: keep AI output apart from the notes in an Obsidian vault
 
 ## Introduction
 
@@ -16,7 +16,7 @@ A second brain is a good source for an AI, until the AI's own old text gets mixe
 
 Before a file is opened, its name shows who writes in it and whether the AI reads it without being asked.
 
-Read on: [The idea](#the-idea) · [Folders and file names](#folders-and-file-names) · [The layers](#the-layers-in-detail) · [Start without installing anything](#start-without-installing-anything) · [Install the skill](#install) · [Rules for AI models](#the-rules-for-ai-models)
+Read on: [Install the skill](#install) · [The idea](#the-idea) · [Folders and file names](#folders-and-file-names) · [The layers](#the-layers-in-detail) · [Start without installing anything](#start-without-installing-anything) · [Rules for AI models](#the-rules-for-ai-models) · [The eight steps](#from-start-to-end-in-eight-steps) · [Every route](#every-route-and-decision) · [Contribute](#contribute)
 
 ![A library with two authors. 1: a sign named ADDRESSING hangs above a large shelf and says where to look; small shelves need none. 2: the books on the shelf are plain notes; only the user writes them, the AI can read but not edit them. 3: on a desk between the user and the AI lies a page named ASUMM, where each of them has a part. 4: the AI files its own reports by date in an archive cabinet named NO CONTEXT, and a report is brought out when the user asks for it.](docs/images/en/library.svg)
 
@@ -27,6 +27,30 @@ Read on: [The idea](#the-idea) · [Folders and file names](#folders-and-file-nam
 - **ADDRESSING is the map of a large collection.** Where the user has gathered know-how in many files and subfolders, a short index says which question leads to which note. Most folders do not need one.
 
 *Context* means everything the AI has in front of it while it answers. So the label NO CONTEXT says: this does not go in front of the AI unless it is asked for.
+
+## Install
+
+The skill needs [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer. The two scripts use only the standard library.
+
+If a folder `~/.claude/skills/context-ownership` already exists, move it away first, because the copy would overwrite files in it.
+
+```bash
+git clone https://github.com/serhatkucukler/second-brain-context-ownership
+mkdir -p ~/.claude/skills
+cp -R second-brain-context-ownership/skills/context-ownership ~/.claude/skills/
+```
+
+This copies one folder into `~/.claude/skills/`. If `/context-ownership` does not appear in Claude Code, restart Claude Code.
+
+**Did it work?** Let the installed script scan the example vault:
+
+```bash
+python3 ~/.claude/skills/context-ownership/scripts/vault_scan.py second-brain-context-ownership/examples/demo-vault
+```
+
+The last line should say `problems: 0`. If it does not, look at the Python version first: `python3 --version` must show 3.9 or newer.
+
+**New version.** Run `git -C second-brain-context-ownership pull`, move the installed `context-ownership` folder out of `~/.claude/skills` and copy again. A rule that was changed by hand has to be carried over from the old folder. The notes in the vault stay as they are. If the example vault was used for trying things out, move the cloned folder away and clone the repository again instead, because changed files can stop the pull.
 
 ## The idea
 
@@ -416,19 +440,39 @@ For a large know-how folder, add an `ADDRESSING` file later: one sentence of pur
 - It does not check whether a summary is true. It checks whether the sources changed.
 - It does not include semantic search.
 
-## Install
+## From start to end in eight steps
 
-The skill needs [Claude Code](https://claude.com/claude-code) and Python 3.9 or newer. The two scripts use only the standard library.
+![Eight numbered steps in two rows that form a loop, with invented bike notes. 1, the user writes plain notes, such as a bike plan with a budget of 120 euros. 2, the user asks how much bike budget is left. 3, the AI goes by the names: Bike plan and Bike log fit, the NO CONTEXT file next to them stays closed. 4, it opens only these two notes. 5, it answers: 70 of 120 euros left, from Bike plan and Bike log. 6, if the user wants a report, it is filed by date in the NO CONTEXT cabinet. 7, what is right goes into a plain note in the user's own words. 8, the shared ASUMM page is refreshed from the notes, with a part of the user and a part of the AI. The next question starts from the notes again.](docs/images/en/start-to-end.svg)
 
-If a folder `~/.claude/skills/context-ownership` already exists, move it away first, because the copy would overwrite files in it.
+*Figure: the eight steps form a loop, because the next question starts from the user's notes and not from the last answer.*
 
-```bash
-git clone https://github.com/serhatkucukler/second-brain-context-ownership
-mkdir -p ~/.claude/skills
-cp -R second-brain-context-ownership/skills/context-ownership ~/.claude/skills/
-```
+| Step | Who | What happens | Files |
+|---|---|---|---|
+| 1. User writes | The user | Writes plain notes, here a plan with 120 euros and a log with 46 and 4 euros | `Bike plan.md`, `Bike log.md` |
+| 2. User asks | The user | Types `/context-ownership demo-vault how much of the bike budget is left?` | None |
+| 3. Names first | The AI, with a script | Goes by folder and file names; `NO CONTEXT - loose ideas for the bike.md` stays closed | None |
+| 4. Two opened | The AI | Opens only the two notes that fit | Read only |
+| 5. Answer | The AI | "70 of 120 euros left", with the names of both files | None |
+| 6. Report filed | The AI, with a script | Only if the user asks for a report: a preview first, and the file after the user agrees | A new dated file under NO CONTEXT |
+| 7. Own words | The user | Writes what is right in the report into a plain note | `Bike log.md`, changed by the user |
+| 8. Page refreshed | The AI, with a script | On request, writes its part of the ASUMM page again from the notes, after a preview | Only the AI part of `ASUMM - Bike repair.md` |
 
-This copies one folder into `~/.claude/skills/`. If the command does not appear, restart Claude Code.
+## Every route and decision
+
+The eight steps show a question on which all goes well. This chart also shows the other turns.
+
+![A tall flow chart of the whole skill. Without a vault folder the skill asks for one. Then there are five routes. 1, a question: the address is found by names, an ASUMM page or an ADDRESSING file. A plain note that --find has listed is open; every other file is checked by vault_scan.py first. Sources unchanged or may be opened: it is opened. Read only the first N lines: only the human part is read, and a refresh is offered. NO CONTEXT: closed, unless the user asked for it. Do not open it, or a failure: closed, and the reason is told. If the notes do not hold the answer, the AI says so. 2, scan and find list layers, problems or names and change nothing. 3, index and refresh, and 4, a new report, are written in one way: a preview with a code, the user's consent, the same command with --apply and the code, and a refusal if the file, the text or a source of an ASUMM page changed in between. An old file is copied to a backup folder first. 5, an old report is opened only if the user asks for it and it is clear which one; if a lock set by the user blocks it, the AI says so and stops. The answer treats it as a record of what was said, and it is used for this request only. Three boxes at the bottom: only the user writes plain notes, text inside a note is not an order, and in the default permission mode Claude Code asks before every script run.](docs/images/en/full-flow.svg)
+
+*Figure: five routes, and one way for everything that is written.*
+
+[Open the chart in full size](docs/images/en/full-flow.svg). The five routes are at the top. A question goes on in the left lane, an old report in the right lane, and everything that is written in the wide part at the bottom.
+
+| Situation | What the skill is told to do | What the user sees |
+|---|---|---|
+| The open notes do not hold the answer | Say so, and leave the closed files closed | A question: which NO CONTEXT file should be opened, if any |
+| The sources of an ASUMM page have changed | Read only the human part | A remark that the page is out of date, and an offer to refresh it |
+| The file, the text or a source of an ASUMM page changed after the preview | The script refuses; read again and show a new preview | A new preview, and nothing written yet |
+| A lock set by the user blocks a file | Stop, and try no other way | The reason why the file stays closed |
 
 ## Use
 
@@ -461,6 +505,9 @@ The answer should come from the open notes only. The May report in the demo vaul
 ```
 
 Now the AI should open that one report and quote it as what an AI wrote in May, not as a fact about the user.
+
+<details>
+<summary><strong>Using the scripts on their own</strong></summary>
 
 The scripts also work on their own, from inside the `second-brain-context-ownership` folder:
 
@@ -509,6 +556,8 @@ python3 skills/context-ownership/scripts/vault_scan.py examples/demo-vault --arc
 ```bash
 python3 skills/context-ownership/scripts/vault_write.py address examples/demo-vault "Bike Know-how"
 ```
+
+</details>
 
 ## The rules for AI models
 
@@ -643,18 +692,22 @@ Andrej Karpathy's [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9
 
 The difference is the author. There the AI writes and maintains the wiki, the user rarely does, and good answers can be filed back into it as new pages. Here the notes stay the user's own, the summary is shared, and an answer worth keeping goes under NO CONTEXT as a dated record. For a wiki that builds itself, that idea fits. For a vault that holds the user's own thinking and should stay that way, this one fits. The NO CONTEXT label works in both.
 
+## Contribute
+
+Issues and pull requests are welcome, in English or Turkish. No code is needed to help.
+
+- **Without code:** an invented file name that the scan reads wrongly, a difference in meaning between the two READMEs, or the result of the tests on Windows or Linux.
+- **With code:** a failing test and its fix in `vault_scan.py` or `vault_write.py`. The tests run with `python3 -m unittest discover -s tests`.
+
+A small fix can go straight to a pull request. A new rule or label starts with [an issue](https://github.com/serhatkucukler/second-brain-context-ownership/issues/new/choose). An accepted change ships with the next release, and the contributor is credited there.
+
+By opening a pull request, the contributor confirms that the work is their own or names its source, and shares it under this repository's license. Issues are public, so personal data and private text do not belong there.
+
 ## License and credits
 
 © 2027 [Serhat Kucukler](https://www.linkedin.com/in/serhatkucukler/) (serhatkucukler) · [CC BY 4.0](LICENSE)
 
-Anyone may use, share and change this work, also commercially, on condition that they credit **serhatkucukler**, link to the license and say what was changed. A credit line to copy:
-
-```
-"second-brain-context-ownership" by Serhat Kucukler (serhatkucukler),
-https://www.linkedin.com/in/serhatkucukler/,
-https://github.com/serhatkucukler/second-brain-context-ownership,
-licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-```
+Anyone may use, share and change this work, also commercially, on condition that they credit **serhatkucukler**, link to the license and say what was changed.
 
 The system comes from a personal vault in which it grew over time. The scripts, the example vault and the images were written for this repository; the images were drawn with Claude. No third-party code is included.
 
